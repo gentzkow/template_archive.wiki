@@ -5,9 +5,9 @@ By default, we follow the [Github Flow](https://guides.github.com/introduction/f
 
 The assignee should create a new branch using `git branch` or `git checkout -b` on the command line, by clicking the "add branch" icon in the Github desktop client, or by creating the branch on the repository's Github page.
 
-The issue branch should be named `issueXXX_description`, where `XX` is the Github issue number and `description` is a version of the issue title (e.g., issue123_update_appx_figures). The description can be more compact than the issue title itself, but should be descriptive enough that other team members can understand what is being worked on in the branch.
+The issue branch should be named `issueXXX-description`, where `XX` is the Github issue number and `description` is a version of the issue title (e.g., issue123-update-appx-figures). The description can be more compact than the issue title itself, but should be descriptive enough that other team members can understand what is being worked on in the branch.
 
-For complex issues, additional branches can be made off of the main `issueXXX_brief_description` branch. These sub-issue branches should be merged into the main issue branch before the main issue branch is merged back to the master branch.
+For complex issues, additional branches can be made off of the main issue branch. These should be named `issueXXX-description/sub-branch-description` (e.g., issue123-update-appx-figures/refactor) These sub-issue branches should be merged into the main issue branch before the main issue branch is merged back to the master branch.
 
 ### Commit
 
