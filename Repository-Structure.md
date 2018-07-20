@@ -6,7 +6,7 @@ A user with no special experience should be able to clone the repository, delete
 
 There are two key rules that are the bedrock of replicability.
 
-#### Rule #1: Important commit must follow a complete run of the relevant build script
+#### Rule #1: Important commits must follow a complete run of the relevant build script
 
 Important commits are any commit merged to master, any commit that defines a final issue deliverable, and the final commit before a pull request. See discussion on the [Workflow](https://github.com/gentzkow/template/wiki/Workflow) page [here](https://github.com/gentzkow/template/wiki/Workflow#commit).
 
