@@ -4,4 +4,9 @@ This manual collects a set of procedures we have found productive in oranizing r
 
 The document [*Code and Data for the Social Sciences: A Practitioner's Guide*](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) provides an overview of the underlying ideas and principles on which our approach is based. We recommend that everyone read it before reading the rest of this RA manual. We expect RAs to read it carefully and apply it faithfully.
 
+There are three **golden rules** that form the bedrock of our approach
+
+* [Every issue must conclude with a reproducible deliverable](https://github.com/gentzkow/template/wiki/Issues)
+* [Important commits must follow a complete run of the relevant build script](https://github.com/gentzkow/template/wiki/Repository-Structure#rule-1-important-commits-must-follow-a-complete-run-of-the-relevant-build-script)
+* [All external dependencies must be robustly documented](https://github.com/gentzkow/template/wiki/Repository-Structure#rule-2-all-external-dependencies-must-be-robustly-documented)
 
