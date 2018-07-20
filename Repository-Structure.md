@@ -7,7 +7,7 @@ This means that a user with no special experience should be able to clone the re
 
 ### Scope
 
-A repository typically contains all work related to a specific research project (e.g., a single journal article). This includes the data, analysis, paper draft, slides, and any supplementary information like data use agreements, notes from seminar presentations, and so on.
+A repository typically contains all work related to a single research project (e.g., a single journal article). This includes the data, analysis, paper draft, slides, and any supplementary information like data use agreements, notes from seminar presentations, and so on.
 
 
 
