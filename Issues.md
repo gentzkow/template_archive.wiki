@@ -1,8 +1,11 @@
+## Overview
+
 We organize all of our work around [Github issues](https://guides.github.com/features/issues/). This allows us to organize and track what is happening on a project, and also provides a durable, replicable record of the work for future reference.
 
 Every issue has a reporter (the person who created it) and one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
 
-Issues are referenced by their Github issue number (e.g., "#5") when it is clear from context what repository the issue is in, or by the name of the repository plus the issue number (e.g., "news_trends #5") when it is not. Any reference to a Github issue in a comment thread, email, etc. should be hyperlinked to the issue itself. Note that Github does this automatically if you typle "#" followed by a number in a Github issue thread.
+The most important rule is: **Every issue must conclude with a reproducible [deliverable](XX)**.
+
 
 ## Scope
 
@@ -64,6 +67,8 @@ If you have a question that requires input or attention from another lab member,
 It is up to the you to judge the optimal time to request feedback from the reporter (or PIs on the project, etc.). You should usually not send results until you have spent some time making sure they are correct and make sense. When you do request feedback, you should provide a clear and concise summary making clear the situation and exactly what input you need. At the same time, you should not feel shy about requesting feedback when you are confident it will be efficient and valuable.
 
 If you have an important interaction about an issue outside of GitHub -- in person, over video chat, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached. 
+
+Issues are referenced by their Github issue number (e.g., "#5") when it is clear from context what repository the issue is in, or by the name of the repository plus the issue number (e.g., "news_trends #5") when it is not. Any reference to a Github issue in a comment thread, email, etc. should be hyperlinked to the issue itself. Note that Github does this automatically if you typle "#" followed by a number in a Github issue thread.
 
 Any reference to a file, directory, paper, or webpage should be hyperlinked to a permanent URL. [This page](https://help.github.com/articles/getting-permanent-links-to-files/) has instructions for getting permanent URLs for files in Github repositories. Links to Dropbox files and directories can be copied from the web or desktop client.
 
