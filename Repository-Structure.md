@@ -34,17 +34,24 @@ In some cases, a repository builds a dataset or other resources that are then us
 
 For small to medium scale projects we commit data directly to the repository (using GIT LFS). Large data and other large inputs / outputs are stored outside the repository, typically on Dropbox.
 
-## Directories
+## Modules
 
-The key building block of our repositories is a *directory*. We use this term to refer to a module 
+The key building block of our repositories is a *module*. A module is a directory with a [build script](XX) at its top level, an `/output/` subdirectory, and one or more input subdirectories such as `/code/` or `/input/`. 
 
-## Inputs and outputs
+A module is a self contained unit whose output can always be reproduced by running the build script. A module must declare all of its inputs (files from other parts of the repository that it requires to run) as well as its [external dependencies](XX) (files from outside the repository that it requires to run). Provided the the inputs and external dependencies are available, the module should run successfully regardless of what machine it is on or where it is located on disk.
 
 ## Build scripts
-  - Make.py
 
+A build script is a script at the top level of a module that does the following things in sequence (i) deletes the contents of the /output/ directory; (ii) checks / records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output.
+
+Step (i) is the most important. Deleting the contents of `/output/` guarantees that any output following [Rule #1](XX) is reproducible. 
+
+In our repository template build scripts are written in Python and are always named `make.py`. We use the simple code library [gslab_make](https://github.com/gslab-econ/gslab_python) to automate steps (i) through (iii).
+
+For some large projects we use a more sophisticated suite of build tools called [SCons](XX). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](XX).
 
 ## Standard Directories
+  - raw
   - data
   - analysis
   - paper_slides
