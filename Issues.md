@@ -4,7 +4,7 @@ Every issue has a reporter (the person who created it) and one or more assignees
 
 Issues are referenced by their Github issue number (e.g., "#5") when it is clear from context what repository the issue is in, or by the name of the repository plus the issue number (e.g., "news_trends #5") when it is not. Any reference to a Github issue in a comment thread, email, etc. should be hyperlinked to the issue itself. Note that Github does this automatically if you typle "#" followed by a number in a Github issue thread.
 
-### Scope
+## Scope
 
 An issue is a discrete, well-defined unit of work on a project. Normally this means that an issue should not be more than a week's worth of work, and should not be open for more than a month or two.
 
@@ -14,7 +14,7 @@ Issues should not be opened until the assignee is ready to work on them actively
 
 If work stops on an issue for any reason and is not expected to resume soon, the issue should be closed with an interim summary. If we plan to continue work later this can be noted on the project outline in the repository's Github wiki along with a link to the original issue.
 
-### Title
+## Title
 
 The issue title should be descriptive enough that somebody looking back at it later will be able to understand what the purpose of the issue was and how it fits into the larger context. It should be written in title caps, use the imperative mood, and not end in a period ("Revise main figure") not ("main figure.").  [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good Git commit message; the same principles apply to good issue titles as well.
 
@@ -28,7 +28,7 @@ Bad titles:
 * Robustness 
 * Incorrect inputs causing error. 
 
-### Description
+## Description
 
 The issue description should state the goals of the issue clearly. Like the title, it should usually be written in imperative mode. The description should be precise enough that a third party can judge whether the issue was completed or not. It should include enough explanation and context that someone who is not intimately familiar with the other work going on at that moment can understand it clearly -- remember that we will often be returning to these issues many months or even years later and trying to understand what was going on. If an issue relates directly to one or more other issues, this should be stated in the description with a link to the other isssue(s) (e.g., "Follow-up to #5").
 
@@ -51,7 +51,7 @@ Bad description
 Redoing everything on Sherlock including the subsampling. Remember we want alpha not only the regular nodes.
 ```
 
-### Comments
+## Comments
 
 Comments in Github issue threads are the main way we communicate about our work. 
 
@@ -68,7 +68,7 @@ If you have an important interaction about an issue outside of GitHub -- in pers
 Any reference to a file, directory, paper, or webpage should be hyperlinked to a permanent URL. [This page](https://help.github.com/articles/getting-permanent-links-to-files/) has instructions for getting permanent URLs for files in Github repositories. Links to Dropbox files and directories can be copied from the web or desktop client.
 
 
-### Deliverable
+## Deliverable
 
 It is up to you (the assignee) to judge when the objectives in the task description plus any issues that have come up in the comment stream have been resolved. As a rule, you do not need to request confirmation of this from the reporter (or PIs on the project).
 
