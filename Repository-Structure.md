@@ -62,5 +62,3 @@ For some large projects we use a more sophisticated suite of build tools called 
 ## LFS and .gitattributes
 
 ## .gitignore
-
-## SCONS
