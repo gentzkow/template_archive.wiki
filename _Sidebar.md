@@ -2,7 +2,9 @@
 
 [Project Outline](https://github.com/gentzkow/template/wiki/Project-Outline)
 
-#RA Manual
+---
+
+### RA Manual
 * [Introduction](https://github.com/gentzkow/template/wiki/Introduction)
 * [Setup](https://github.com/gentzkow/template/wiki/Setup)
 * [Issues](https://github.com/gentzkow/template/wiki/Issues)
