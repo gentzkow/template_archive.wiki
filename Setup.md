@@ -35,12 +35,12 @@ We use Dropbox to store files that are too big for Github (even with LFS), as we
 
 We use Python to control the running of code and for many other data buidling and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual.
 
-Python currently exists in two different development streams, one with versions numbered 2.X and one with versions numbered 3.X. We currently use version 2.X for our projects and you should make sure you have this verison installed.
+Python currently exists in two different development streams, one with versions numbered 2.X and one with versions numbered 3.X. We use version 3.X for our projects and you should make sure you have this version installed.
 
 We have developed some simple Python tools for managing the execution of code in our repositories which are collected in the [gslab_python](https://github.com/gslab-econ/gslab_python) repository. Everyone should have an updated version of these tools installed.
 
 **Setup Steps:** 
-1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not, or if you only have the 3.X version, you can install it by downloading the most recent 2.X release [here](https://www.python.org/getit/). 
+1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
 2. [Install the GSLab Python Library](https://github.com/gslab-econ/gslab_python).
 
 ### Lyx
