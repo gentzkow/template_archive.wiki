@@ -20,3 +20,5 @@ config_user.yaml
 
 See also "[MG Template Notes](https://www.evernote.com/l/AAShbTUuKCdBFJU7XCeoeUyJzQw81Pb5mIU)" in Evernote.
 
+See also Hunt's RA manual [here](https://github.com/huntallcott/lab/wiki/Overview)
+
