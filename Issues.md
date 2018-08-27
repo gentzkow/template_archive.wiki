@@ -7,7 +7,7 @@ The most important rule is: **Every issue must conclude with a reproducible [del
 
 ## Scope
 
-An issue is a discrete, well-defined unit of work on a project. Normally this means that an issue should not be more than a week's worth of work, and should not be open for more than a month or two.
+An issue is a discrete, well-defined unit of work on a project. Normally this means that an issue should not be more than a couple of weeks' worth of work, and should not be open for more than a month or two.
 
 Issues are too broad if they become open-ended and end up mixing multiple work threads. "Write the follow up paper" or "Do the analysis" are usually not good issues (unless the project is very small). Sometimes an issue that started with manageable scope will grow as the project expands or new questions arise. At this point it is a good idea to carve off subparts into separate issues and close the original issue with an interim summary.
 
