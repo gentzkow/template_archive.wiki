@@ -6,6 +6,7 @@
 * [ ] Have lab members test `template` (on different computing environments) and try to break it
 * [ ] Write `README.md` and add user guides where appropriate
 * [ ] Refactor tablefill and textfill 
+* [ ] Consider adding minimum versions for required software (Python, Stata, R, Lyx, etc.)
 
 ---
 
