@@ -1,6 +1,6 @@
 By default, we follow the [Github Flow](https://guides.github.com/introduction/flow/) workflow model. All work on an issue happens in a separate repository *branch*. When work is done, the assignee issues a *pull request* which may include a request for peer review. Once review (if any) is complete, the changes are *merged* back to the master branch and the final comment / deliverable are posted.
 
-For simple repositories we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/gentzkow/template/wiki/Workflow#exceptions-to-standard-workflow) section below.
+In some cases we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/gentzkow/template/wiki/Workflow#exceptions-to-standard-workflow) section below.
 
 ## Branch
 
