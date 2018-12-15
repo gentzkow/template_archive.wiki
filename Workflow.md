@@ -60,9 +60,11 @@ All peer review comments should be made on the pull request itself, not on the o
 ## Exceptions to Standard Workflow
 
 **No issue branch:** It is permissable to skip the step of creating an issue branch and commit changes directly to `master` when all of the following are true:
-    - The issue is small in scope and will involve no more than a few commits
-    - No one else will be working on the same content at the same time
-    - All commits follow complete runs of `make.py`
+- The issue is small in scope and will involve no more than a few commits
+- No one else is likely to be working on the same content at the same time
+- All commits follow complete runs of `make.py`
+
+Separately, for some projects / repositories we may decide to impose a rule of skipping branches committing to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
 
 **No pull request:** It is permissable to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
 
