@@ -64,7 +64,7 @@ All peer review comments should be made on the pull request itself, not on the o
 - No one else is likely to be working on the same content at the same time
 - All commits follow complete runs of `make.py`
 
-Separately, for some projects / repositories we may decide to impose a rule of skipping branches committing to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
+Separately, for some projects / repositories we may decide to use a simplified workflow where we commit everything to `master` by default. This could happen, for example, if some co-authors are unfamiliar with `git` and prefer the simpler workflow. In such cases we need to pay attention to avoid cases where many people will be working on the same content at the same time. We also impose a strict rule that all commits follow complete runs of `make.py`.
 
 **No pull request:** It is permissable to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
 
