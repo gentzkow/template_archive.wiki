@@ -20,4 +20,5 @@ See also Hunt's RA manual [here](https://github.com/huntallcott/lab/wiki/Overvie
 - Each directory should be able to run on clean checkout of repo; so anything called by inputs.txt must be checked in
 - config_user.yaml should never be committed
 - Do not commit commented out code in major commits
+- config.yaml should be a one stop shop for all repository-wide metadata. Metadata that pertains only to a single module can be stored in config_module.yaml at the top level of the module.
 
