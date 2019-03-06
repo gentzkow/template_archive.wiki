@@ -33,7 +33,7 @@ We use Dropbox to store files that are too big for Github (even with LFS), as we
 
 ### Python
 
-We use Python to control the running of code and for many other data buidling and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual.
+We use Python to control the running of code and for many other data buidling and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription. 
 
 Python currently exists in two different development streams, one with versions numbered 2.X and one with versions numbered 3.X. We use version 3.X for our projects and you should make sure you have this version installed.
 
@@ -51,7 +51,7 @@ We use Lyx as our front end Latex editor for most projects. Documentation is on 
 
 ### R
 
-[R](https://www.r-project.org/) is one of the main statistical packages we use. Good resources for learning R are the [Analysis](http://swcarpentry.github.io/r-novice-gapminder/) and [Programming](http://swcarpentry.github.io/r-novice-inflammation/) tutorials from Software Carpentry.
+[R](https://www.r-project.org/) is one of the main statistical packages we use. Good resources for learning R are the [Analysis](http://swcarpentry.github.io/r-novice-gapminder/) and [Programming](http://swcarpentry.github.io/r-novice-inflammation/) tutorials from Software Carpentry. [R4DS](https://r4ds.had.co.nz/) is a great introduction to all stages of the data analysis pipeline. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses covering a wide range of topics; several introductory courses are free, while more advanced courses require a subscription. 
 
 **Setup Steps:** [Install R](https://cran.cnr.berkeley.edu/). [Install R Studio](https://www.rstudio.com/), a helpful desktop front end.
 
