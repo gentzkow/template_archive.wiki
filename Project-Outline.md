@@ -5,7 +5,7 @@
 * [ ] Create more detailed example scripts for `template`
 * [ ] Have lab members test `template` (on different computing environments) and try to break it
 * [X] Write `README.md` and add user guides where appropriate
-* [In progress] Refactor tablefill and textfill 
+* [X] Refactor tablefill and textfill 
 * [ ] Consider adding minimum versions for required software (Python, Stata, R, Lyx, etc.)
 * [X] Add output_local functionality
 * [ ] Add top level /examples/ directory containing modules illustrating lots of different use cases. Consider making the main repository modules use only Python + Latex and then use the /examples/ to illustrate Stata, R, Lyx, as well as other things like Matlab, etc. that we want to support.
