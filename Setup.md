@@ -35,13 +35,13 @@ We use Dropbox to store files that are too big for Github (even with LFS), as we
 
 We use Python to control the running of code and for many other data building and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription. 
 
-Python currently exists in two different development streams, one with versions numbered 2.X and one with versions numbered 3.X. We use version 3.X for our projects and you should make sure you have this version installed.
+Python currently exists in two different development streams, Python 2 (versions numbered 2.X) and Python 3 (versions numbered 3.X). We use Python 3 for our projects and you should make sure you have this version installed.
 
 We have developed some simple Python tools for managing the execution of code in our repositories which are collected in the [gslab_python](https://github.com/gslab-econ/gslab_python) repository. Everyone should have an updated version of these tools installed.
 
 **Setup Steps:** 
 1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
-2. [Install the GSLab Python Library](https://github.com/gslab-econ/gslab_python).
+2. [Install the GSLab Make Library](https://github.com/gentzkow/gslab_make).
 
 ### LyX
 
@@ -53,7 +53,7 @@ We use LyX as our front end Latex editor for most projects. Documentation is on 
 
 [R](https://www.r-project.org/) is one of the main statistical packages we use. Good resources for learning R are the [Analysis](http://swcarpentry.github.io/r-novice-gapminder/) and [Programming](http://swcarpentry.github.io/r-novice-inflammation/) tutorials from Software Carpentry. [R4DS](https://r4ds.had.co.nz/) is a great introduction to all stages of the data analysis pipeline. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses covering a wide range of topics; several introductory courses are free, while more advanced courses require a subscription. 
 
-**Setup Steps:** [Install R](https://cran.cnr.berkeley.edu/). [Install R Studio](https://www.rstudio.com/), a helpful desktop front end.
+**Setup Steps:** [Install R](https://cran.cnr.berkeley.edu/). [Install R Studio](https://www.rstudio.com/), an extremely useful integrated development environment.
 
 ### Stata
 
