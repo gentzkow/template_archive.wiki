@@ -33,7 +33,7 @@ We use Dropbox to store files that are too big for Github (even with LFS), as we
 
 ### Python
 
-We use Python to control the running of code and for many other data buidling and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription. 
+We use Python to control the running of code and for many other data building and analysis tasks. There are many excellent online introductions to Python including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is the definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription. 
 
 Python currently exists in two different development streams, one with versions numbered 2.X and one with versions numbered 3.X. We use version 3.X for our projects and you should make sure you have this version installed.
 
@@ -43,11 +43,11 @@ We have developed some simple Python tools for managing the execution of code in
 1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
 2. [Install the GSLab Python Library](https://github.com/gslab-econ/gslab_python).
 
-### Lyx
+### LyX
 
-We use Lyx as our front end Latex editor for most projects. Documentation is on the main page [here](https://www.lyx.org/). Note that you will need to install a TeX system such as MiKTeX on Windows or MacTex on Mac OS before installing the Lyx software itself. Instructions for this are on the Lyx download page.
+We use LyX as our front end Latex editor for most projects. Documentation is on the main page [here](https://www.lyx.org/). Note that you will need to install a TeX system such as MiKTeX on Windows or MacTex on Mac OS before installing the LyX software itself. Instructions for this are on the LyX download page.
 
-**Setup Steps:** [Install Lyx](https://www.lyx.org/Download)
+**Setup Steps:** [Install LyX](https://www.lyx.org/Download)
 
 ### R
 
