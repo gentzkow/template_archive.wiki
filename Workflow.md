@@ -14,7 +14,7 @@ For complex issues, additional branches can be made off of the main issue branch
 
 All commits related to an issue should be made to the issue branch(es).
 
-Commits should normally involve changes to code in only one [directory](XXX). 
+Commits should normally involve changes to code in only one [module](https://github.com/gentzkow/template/wiki/Repository-Structure#modules). 
 
 Any commit that involves changes to code should happen immediately after running a directory's build script (`make.py`). If you do not wish to run all components of a directory you can comment out those components in `make.py` before running it. Exceptions to this rule can be made for minor edits that do not affect the substance of the code (e.g., editing a comment) or in cases where you wish to commit work in progress that is not ready to run; in these cases, your commit message should indicate that the build script was not run (e.g., "make.py not run on this commit"). 
 
