@@ -6,7 +6,7 @@ A user with no special experience should be able to clone the repository, delete
 
 There are two key rules that are the bedrock of reproducibility.
 
-#### Rule #1: Important commits must follow a complete run of the relevant build script
+#### Golden Rule #2: Important commits must follow a complete run of the relevant build script
 
 Important commits are any commit merged to master, any commit that defines a final issue deliverable, and the final commit before a pull request. See discussion on the [Workflow](https://github.com/gentzkow/template/wiki/Workflow) page [here](https://github.com/gentzkow/template/wiki/Workflow#commit).
 
@@ -16,7 +16,7 @@ Without this rule, a user has no way of knowing what combination of code and inp
 
 Running the [build scripts](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts) before committing eliminates this ambiguity. The first step in a build script is to delete and recreate the relevant `/output/`. So long as no changes are made between the completion of the build script and the time of commit, the user can be confident that everything in `/output/` was created by the build script and the code that it calls as of that commit. Re-running the build script at that commit must reproduce the output (provided rule #2 is followed as well!).
 
-#### Rule #2: All external dependencies must be robustly documented
+#### Golden Rule #3: All external dependencies must be robustly documented
 
 An external dependency is anything outside the repository that the code uses as inputs. This can include data files that are too large to be committed directly (even with [Git LFS](https://git-lfs.github.com/)); code libraries / packages / modules for Python, R, or Stata; and output of other repositories.
 
