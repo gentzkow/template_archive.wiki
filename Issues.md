@@ -4,8 +4,9 @@ Every issue has a reporter (the person who created it) and one or more assignees
 
 ## Golden Rule
 
-(1) **Every issue must conclude with a reproducible [deliverable](XX)**.
+**Golden Rule #1: Every issue must conclude with a reproducible deliverable**.
 
+See the [Deliverable](https://github.com/gentzkow/template/wiki/Issues#deliverable) section below.
 
 ## Scope
 
