@@ -2,12 +2,6 @@ We organize all of our work around [Github issues](https://guides.github.com/fea
 
 Every issue has a reporter (the person who created it) and one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
 
-## Golden Rule
-
-**Golden Rule #1: Every issue must conclude with a reproducible deliverable**.
-
-See the [Deliverable](https://github.com/gentzkow/template/wiki/Issues#deliverable) section below.
-
 ## Scope
 
 An issue is a discrete, well-defined unit of work on a project. Normally this means that an issue should not be more than a couple of weeks' worth of work, and should not be open for more than a month or two.
@@ -75,6 +69,8 @@ Any reference to a file, directory, paper, or webpage should be hyperlinked to a
 
 
 ## Deliverable
+
+**Golden Rule #1: Every issue must conclude with a reproducible deliverable**
 
 It is up to you (the assignee) to judge when the objectives in the task description plus any issues that have come up in the comment stream have been resolved. As a rule, you do not need to request confirmation of this from the reporter (or PIs on the project).
 
