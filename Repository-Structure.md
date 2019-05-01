@@ -57,13 +57,13 @@ It is important to draw a distinction between `/raw/` and `/input/`. `/raw/` sho
 
 `/input/` should contain all inputs used by `/code/` to generate outputs for the module; this can include files from `/raw/` as well as files from other parts of the repository. Therefore, all scripts in `/code/` should only ever reference files contained in `/input/`. 
 
-To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should exist as symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`.
+To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should exist as symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`.
 
 ## Build Scripts
 
 A build script is a script at the top level of a module that does the following things in sequence: (i) deletes the contents of `/output/`; (ii) checks and records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Step (i) is the most important. Deleting the contents of `/output/` guarantees that any output following [**Rule #1**](https://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules) is reproducible. 
 
-In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gentzkow/gslab_make) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gentzkow/gslab_make/blob/master/gslab_make/README.md).
+In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gentzkow/template/blob/master/lib/gslab_make/README.md).
 
 For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](SCons).
 
