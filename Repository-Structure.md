@@ -111,10 +111,10 @@ The wiki for a repository can contain administrative documentation such as:
 
 Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, every `/raw/` directory should have its own [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) the provenance of all source files
 
-## LFS and `.gitattributes`
+## LFS and .gitattributes
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
 
 To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks data, image, pdf files including those with the following extensions: *.pdf, *.csv, *.dta, *.rda, *.rds, *.png, *.zip. If a repository creates data, image, or other large files that are not included in this list, their extensions should be added to `.gitattributes`.
 
-## `.gitignore`
+## .gitignore
 Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores files including `config_user.yaml`, `/external/` and `/input/` subdirectories (they should contain symbolic links, which can be automatically created via `gslab_make`), `/output_local/` subdirectories (they contain large outputs that will be stored outside of Github), and intermediate /temporary files such as *.pyc files created by Python and *.Rhistory files created by R.
