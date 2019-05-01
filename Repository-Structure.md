@@ -50,7 +50,7 @@ In our template repository, we use the following structure as the basis for all 
   - `/temp/`: Temporary files used only within the module that should not be committed
   - `/log/`: Log files.
   - `/output/`: Module output committed to the repository
-  - `/output_local/`: Module output used outside the module but not committed (e.g., because it the files are too large)
+  - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large)
   - `externals.txt`: File where external dependencies for the module are declared.
   - `inputs.txt`: File where inputs for the module are declared.
   - `make.py`: Build script.
