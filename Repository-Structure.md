@@ -43,19 +43,17 @@ A module is a self-contained unit whose output can always be reproduced by runni
 In our template repository, we use the following structure as the basis for all of our modules:
 
 #### Standard Module Structure
-  - `/raw/`: Subdirectory containing raw source files.
-  - `/code/`: Subdirectory containing scripts used to generate outputs.
-  - `/input/`: Subdirectory containing all inputs for the module.
-  - `/external/`: Subdirectory containing all external dependencies for the module.
-  - `/log/`: Subdirectory containing logs.
-  - `/output/`: Subdirectory containing all outputs for the module.
+  - `/raw/`: Raw data and source files.
+  - `/code/`: Scripts used to generate outputs.
+  - `/input/`: Files or links to files produced in the repository outside the module.
+  - `/external/`: Files or links to files outside the repository.
+  - `/log/`: Log files.
+  - `/output/`: Outputs for the module.
   - `externals.txt`: File where external dependencies for the module are declared.
   - `inputs.txt`: File where inputs for the module are declared.
   - `make.py`: Build script.
 
-It is important to draw a distinction between `/raw/` and `/input/`. `/raw/` should contain raw source files for the module and any associated documentation. `/raw/` should additionally include a `readme.txt` with the following information: (i) name and description of the raw source files; (ii) when and where the raw source files were obtained; (iii) the original form of the raw source files if any modifications were made. 
-
-`/input/` should contain all inputs used by `/code/` to generate outputs for the module; this can include files from `/raw/` as well as files from other parts of the repository. Therefore, all scripts in `/code/` should only ever reference files contained in `/input/`. 
+`/raw/` should contain raw source files for the module and any associated documentation. `/raw/` should additionally include a `readme.txt` with the following information: (i) name and description of the raw source files; (ii) when and where the raw source files were obtained; (iii) the original form of the raw source files if any modifications were made. The template includes an example `readme.txt` file; you should follow the format of this file by default.
 
 To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should exist as symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`.
 
