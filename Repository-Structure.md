@@ -135,7 +135,7 @@ To have a file be tracked by Git LFS instead of Git, it must be added to the `.g
 ```
 
 ## `.gitignore`
-Often times, we do not want to commit a file to Git. For example, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores the following files:
+Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores the following files:
 
 ```
 # `config_user.yaml` is ignored as it contains user-specific settings
