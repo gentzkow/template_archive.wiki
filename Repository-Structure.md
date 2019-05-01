@@ -18,7 +18,7 @@ Running the [build scripts](https://github.com/gentzkow/template/wiki/Repository
 
 #### Golden Rule #3: All external dependencies must be robustly documented
 
-An external dependency is anything outside the repository that the code uses as inputs. This can include data files that are too large to be committed directly (even with [Git LFS](https://git-lfs.github.com/)); code libraries / packages / modules for Python, R, or Stata; and output of other repositories.
+An external dependency is anything outside the repository that the code uses as input. This can include data files that are too large to be committed directly (even with [Git LFS](https://git-lfs.github.com/)); code libraries / packages / modules for Python, R, or Stata; and output of other repositories.
 
 When there are no external dependencies, following **Rule #1** is sufficient to guarantee replicability. Otherwise, replicability may fail because a user does not know exactly what external resources were used to produce the output and/or the state of those resources has changed.
 
