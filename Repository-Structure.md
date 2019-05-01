@@ -48,7 +48,8 @@ In our template repository, we use the following structure as the basis for all 
   - `/input/`: Files or links to files produced in the repository outside the module.
   - `/external/`: Files or links to files outside the repository.
   - `/log/`: Log files.
-  - `/output/`: Outputs for the module.
+  - `/output/`: Module output committed to the repository
+  - `/output_local/`: Module output not committed (e.g., because it the files are too large)
   - `externals.txt`: File where external dependencies for the module are declared.
   - `inputs.txt`: File where inputs for the module are declared.
   - `make.py`: Build script.
@@ -76,25 +77,19 @@ Our template repository is organized into the following modules:
   - `/lib/`: Contains code libraries used by multiple modules in the repository.
   - `/docs/`: Notes, data use agreements, design documents, and other documentation that is not code
 
-## `config.yaml` and `config_user.yaml`
-At the root of the template repository is two configuration files: `config.yaml` and `config_user.yaml`.
+## Configuration files
+Two configuration files are placed at the root of every repository: `config.yaml` and `config_user.yaml`.
 
-`config.yaml` is a one stop shop for all repository-wide metadata. In our template repository, this includes software requirements to check for in `setup/setup_repository.py` as well as maximum allowed file sizes to pass into `gslab_make.check_repo_size`.
+`config.yaml` contains all settings and metadata for the repository that can be shared across users. In our template repository, this includes software requirements to check for in `setup/setup_repository.py` as well as maximum allowed file sizes to pass into `gslab_make.check_repo_size`. Metadata that pertains only to a single module can be stored in `config_module.yaml` at the top level of the module.
 
-Metadata that pertains only to a single module can be stored in `config_module.yaml` at the top level of the module.
-
-User-specific metadata should be stored in `config_user.yaml` and should not be commited to Github. In our template repository, this includes paths to [external dependencies](https://github.com/gentzkow/template/wiki/Repository-Structure#External-Dependencies) as well as executable names for software. As `config_user.yaml` is not to be commited, a template named `config_user_template.yaml` should be maintained in `setup` so that new users know what user-specific metadata is necessary to initialize the repository.
+`config_user.yaml` contains settings and metadata such as local paths that are specific to an individual user and thus should not be committed to Git. In our template repository, this includes local paths to [external dependencies](https://github.com/gentzkow/template/wiki/Repository-Structure#External-Dependencies) as well as executable names for locally installed software. A template named `config_user_template.yaml` is maintained in `setup`. When a user first downloads a repository they should copy this file to the repository root, rename it `config_user.yaml`, and update it with the appropriate local information.
 
 ## External Dependencies
-External dependencies refer to any file outside the repository that the code uses as an input. For instance, this can include data files that are too large to be committed directly.
+External dependencies refer to any file outside the repository that the code uses as an input. For instance, this can include data files that are too large to be committed directly. Robustly documenting external dependencies is one of our [golden rules](https://github.com/gentzkow/template/wiki/Repository-Structure#golden-rule-3-all-external-dependencies-must-be-robustly-documented) and users should pay special attention to understanding the procedure for this and making sure it is followed faithfully.
 
-All external dependencies should be specified in `config_user.yaml` and any reference to external dependencies in code should be made via an import of `config_user.yaml`. Within a module, the following protocol for external dependencies should be used:
+The paths to all external dependencies should be specified in `config_user.yaml`. **No script in a module should ever reference a path to an external file directly**. Instead, a module's build script should create symbolic links to the relevant external files in the module's `/external/` directory using the paths specified in `config_user.yaml`. Code in the module can then reference the links in `/external/`.
 
-- Specify external dependencies in `config_user.yaml`.
-- Create symbolic links to external dependencies using `gslab_make.link_externals`.
-- Reference external dependencies via symbolic links in `/external/` as opposed to actual path.
-
-When specifying external dependencies in `config_user.yaml`, refer to the top level directory containing the external dependencies. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
+When specifying external dependencies in `config_user.yaml`, the paths should point to  the top level directory containing the external dependencies. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links within a build script. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
 
 #### Output local
 A specific instance of external dependencies is when a module creates a large intermediate file that must be stored outside of Github. The following protocol should be used:
@@ -105,7 +100,7 @@ A specific instance of external dependencies is when a module creates a large in
 
 ## Wiki & Readme
 
-The wiki for a repository should contain the following administrative documentation:
+The wiki for a repository can contain administrative documentation such as:
 
 * Longer-term ideas and todos
 * Notes from team meetings, seminar presentations, and etc.
@@ -114,53 +109,12 @@ The wiki for a repository should contain the following administrative documentat
 * Press coverage
 * Account details for any relevant web services
 
-Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, each module of the repository should contain an additional README (e.g., [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules)) documenting all raw source files.
+Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, every `/raw/` directory should have its own [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) the provenance of all source files
 
 ## LFS and `.gitattributes`
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
 
-To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks the following files with Git LFS:
-
-```
-*.csv filter=lfs diff=lfs merge=lfs -text
-*.dta filter=lfs diff=lfs merge=lfs -text
-*.rda filter=lfs diff=lfs merge=lfs -text
-*.rds filter=lfs diff=lfs merge=lfs -text
-*.pdf filter=lfs diff=lfs merge=lfs -text
-*.png filter=lfs diff=lfs merge=lfs -text
-*.zip filter=lfs diff=lfs merge=lfs -text
-```
+To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks data, image, pdf files including those with the following extensions: *.pdf, *.csv, *.dta, *.rda, *.rds, *.png, *.zip. If a repository creates data, image, or other large files that are not included in this list, their extensions should be added to `.gitattributes`.
 
 ## `.gitignore`
-Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores the following files:
-
-```
-# `config_user.yaml` is ignored as it contains user-specific settings
-*config_user.yaml
-
-# `/external/` and `/input/` subdirectories are ignored as they should contain symbolic links, which can be automatically created via `gslab_make`
-*external/
-*input/
-
-# `/output_local/` subdirectories are ignored as they contain large outputs that will be stored outside of Github
-*output_local/
-
-# The following extensions indicated intermediate files generated by certain programs during compiling
-*.pyc
-*.lyx~
-*.lyx#
-*.lyx.emergency
-*.Rhistory
-*.Rapp.history
-*.DS_Store
-*.aux
-*.fls
-*.lof
-*.lot
-*.nav
-*.snm
-*.toc
-*.out
-*.svn
-*.ipynb
-```
+Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores files including `config_user.yaml`, `/external/` and `/input/` subdirectories (they should contain symbolic links, which can be automatically created via `gslab_make`), `/output_local/` subdirectories (they contain large outputs that will be stored outside of Github), and intermediate /temporary files such as *.pyc files created by Python and *.Rhistory files created by R.
