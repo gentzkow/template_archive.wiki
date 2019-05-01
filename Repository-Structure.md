@@ -20,9 +20,9 @@ Running the [build scripts](https://github.com/gentzkow/template/wiki/Repository
 
 An external dependency is anything outside the repository that the code uses as inputs. This can include data files that are too large to be committed directly (even with [Git LFS](https://git-lfs.github.com/)); code libraries / packages / modules for Python, R, or Stata; and output of other repositories.
 
-When there are no external dependencies, following Rule #1 is sufficient to guarantee replicability. Otherwise, replicability may fail because a user does not know exactly what external resources were used to produce the output and/or the state of those resources has changed.
+When there are no external dependencies, following **Rule #1** is sufficient to guarantee replicability. Otherwise, replicability may fail because a user does not know exactly what external resources were used to produce the output and/or the state of those resources has changed.
 
-Dependencies are robustly documented if (i) a user can easily see what external resources are used as inputs; (ii) we record these resources' location and state at the time the build script is run; (iii) we provide enough provenance information that a user has a good chance of being able to locate or replicate these resources in the future.
+Dependencies are robustly documented if: (i) a user can easily see what external resources are used as inputs; (ii) we record these resources' location and state at the time the build script is run; (iii) we provide enough provenance information that a user has a good chance of being able to locate or replicate these resources in the future.
 
 This method is not foolproof. External resources are outside of the repository and so may be outside of our control, and in some cases we may not be able to guarantee that they do not disappear or change. The practices [below](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) are designed to minimize this risk.
 
@@ -55,17 +55,17 @@ In our template repository, we use the following structure as the basis for all 
 
 It is important to draw a distinction between `/raw/` and `/input/`. `/raw/` should contain raw source files for the module and any associated documentation. `/raw/` should additionally include a `readme.txt` with the following information: (i) name and description of the raw source files; (ii) when and where the raw source files were obtained; (iii) the original form of the raw source files if any modifications were made. 
 
-`/input/` should contain all inputs used by `/code/` to generate outputs for the module: this can include files from `/raw/` as well as files from other parts of the repository. Therefore, all scripts in `/code/` should only ever reference files contained in `/input/`. 
+`/input/` should contain all inputs used by `/code/` to generate outputs for the module; this can include files from `/raw/` as well as files from other parts of the repository. Therefore, all scripts in `/code/` should only ever reference files contained in `/input/`. 
 
 To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should exist as symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`.
 
 ## Build Scripts
 
-A build script is a script at the top level of a module that does the following things in sequence (i) deletes the contents of the /output/ directory; (ii) checks / records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Step (i) is the most important. Deleting the contents of `/output/` guarantees that any output following [Rule #1](hhttps://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules)) is reproducible. 
+A build script is a script at the top level of a module that does the following things in sequence: (i) deletes the contents of `/output/`; (ii) checks and records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Step (i) is the most important. Deleting the contents of `/output/` guarantees that any output following [**Rule #1**](https://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules) is reproducible. 
 
 In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gentzkow/gslab_make) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gentzkow/gslab_make/blob/master/gslab_make/README.md).
 
-For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here]([WIP]).
+For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](SCons).
 
 ## Standard Directories
 
@@ -77,9 +77,9 @@ Our template repository contains the following standard directories:
   - `/setup/`: Directory containing setup instructions for packages / modules required for Python, R, and Stata.
   - `/lib/`: Directory containing repository-wide code libraries.
 
-You should customize your directories as needed. One common additional directory is `/docs/`, where documents such as experimental design and data use agreements are saved.
+You should customize your directories as needed. One common additional directory is `/docs/`, where documents such as data use agreements and experimental design are saved.
 
-## config.yaml and config_user.yaml
+## `config.yaml` and `config_user.yaml`
 At the root of the template repository is two configuration files: `config.yaml` and `config_user.yaml`.
 
 `config.yaml` is a one stop shop for all repository-wide metadata. In our template repository, this includes software requirements to check for in `setup/setup_repository.py` as well as maximum allowed file sizes to pass into `gslab_make.check_repo_size`.
@@ -93,10 +93,8 @@ External dependencies refer to any file outside the repository that the code use
 
 All external dependencies should be specified in `config_user.yaml` and any reference to external dependencies in code should be made via an import of `config_user.yaml`. Within a module, the following protocol for external dependencies should be used:
 
-- Specify external dependencies in config_user.yaml.
-
+- Specify external dependencies in `config_user.yaml`.
 - Create symbolic links to external dependencies using `gslab_make.link_externals`.
-
 - Reference external dependencies via symbolic links in `/external/` as opposed to actual path.
 
 When specifying external dependencies in `config_user.yaml`, refer to the top level directory containing the external dependencies. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
@@ -112,16 +110,16 @@ A specific instance of external dependencies is when a module creates a large in
 
 The wiki for a repository should contain the following administrative documentation:
 
+* Longer-term ideas and todos
 * Notes from team meetings, seminar presentations, and etc.
 * Correspondence with outside parties
-* Longer-term ideas and todos
 * Status updates and replies for journal submissions
-* Account details for any web services
 * Press coverage
+* Account details for any relevant web services
 
 Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, each module of the repository should contain an additional README (e.g., [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules)) documenting all raw source files.
 
-## LFS and .gitattributes
+## LFS and `.gitattributes`
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
 
 To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks the following files with Git LFS:
@@ -136,7 +134,7 @@ To have a file be tracked by Git LFS instead of Git, it must be added to the `.g
 *.zip filter=lfs diff=lfs merge=lfs -text
 ```
 
-## .gitignore
+## `.gitignore`
 Often times, we do not want to commit a file to Git. For example, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores the following files:
 
 ```
