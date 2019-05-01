@@ -59,23 +59,22 @@ To avoid potential mishaps with file duplication, inputs in `/input/` and extern
 
 ## Build Scripts
 
-A build script is a script at the top level of a module that does the following things in sequence: (i) deletes the contents of `/output/`; (ii) checks and records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Step (i) is the most important. Deleting the contents of `/output/` guarantees that any output following [**Rule #1**](https://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules) is reproducible. 
+A build script is a script at the top level of a module that does the following things in sequence: (i) deletes the contents of `/output/`; (ii) checks and records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Deleting the contents of `/output/` in step (i) is essential; it guarantees that any output following [**Rule #1**](https://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules) is reproducible. 
 
 In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gentzkow/template/blob/master/lib/gslab_make/README.md).
 
 For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](SCons).
 
-## Standard Directories
+## Standard Modules
 
-Our template repository contains the following standard directories:
+Our template repository is organized into the following modules:
 
-  - `/data/`: Module to generate intermediate data files.
-  - `/analysis/`: Module to conduct statistical analysis and create tables and figures.
-  - `/paper_slides/`: Module to create PDFs of the paper draft and slides.
-  - `/setup/`: Directory containing setup instructions for packages / modules required for Python, R, and Stata.
-  - `/lib/`: Directory containing repository-wide code libraries.
-
-You should customize your directories as needed. One common additional directory is `/docs/`, where documents such as data use agreements and experimental design are saved.
+  - `/data/`: Produces intermediate data files from raw data.
+  - `/analysis/`: Executes statistical analysis and create tables and figures.
+  - `/paper_slides/`: Creates PDFs of the paper draft and slides.
+  - `/setup/`: Contains setup instructions for packages / modules required for Python, R, and Stata.
+  - `/lib/`: Contains code libraries used by multiple modules in the repository.
+  - `/docs/`: Notes, data use agreements, design documents, and other documentation that is not code
 
 ## `config.yaml` and `config_user.yaml`
 At the root of the template repository is two configuration files: `config.yaml` and `config_user.yaml`.
