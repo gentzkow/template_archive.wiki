@@ -6,7 +6,7 @@ The document [*Code and Data for the Social Sciences: A Practitioner's Guide*](h
 
 There are three **golden rules** that form the bedrock of our approach
 
-1. [Every issue must conclude with a reproducible deliverable](https://github.com/gentzkow/template/wiki/Issues)
+1. [Every issue must conclude with a reproducible deliverable](https://github.com/gentzkow/template/wiki/Issues#deliverable)
 2. [Important commits must follow a complete run of the relevant build script](https://github.com/gentzkow/template/wiki/Repository-Structure#rule-1-important-commits-must-follow-a-complete-run-of-the-relevant-build-script)
 3. [All external dependencies must be robustly documented](https://github.com/gentzkow/template/wiki/Repository-Structure#rule-2-all-external-dependencies-must-be-robustly-documented)
 
