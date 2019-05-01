@@ -2,7 +2,9 @@ We organize all of our work around [Github issues](https://guides.github.com/fea
 
 Every issue has a reporter (the person who created it) and one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
 
-The most important rule is: **Every issue must conclude with a reproducible [deliverable](XX)**.
+## Golden Rule
+
+(1) **Every issue must conclude with a reproducible [deliverable](XX)**.
 
 
 ## Scope
