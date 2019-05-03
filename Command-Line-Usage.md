@@ -42,7 +42,7 @@ R           : Rscript
 Stata       : statamp
 ```
 
-However, these are the default executable names for Mac and therefore likely to differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [Config](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page. 
+However, these are the default executable names for Mac and therefore likely to differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
 
 Executable names for Windows will typically look like the following:
 
