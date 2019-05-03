@@ -85,7 +85,7 @@ Two configuration files are placed at the root of every repository: `config.yaml
 
 `config_user.yaml` contains settings and metadata such as local paths that are specific to an individual user and thus should not be committed to Git. In our template repository, this includes local paths to [external dependencies](https://github.com/gentzkow/template/wiki/External-Dependencies) as well as executable names for locally installed software. A template named `config_user_template.yaml` is maintained in `setup`. When a user first downloads a repository they should copy this file to the repository root, rename it `config_user.yaml`, and update it with the appropriate local information.
 
-The default `config_user.yaml` sets the following executable names for locally installed software. If any executable name differ on your computer, adjust the value in `config_user.yaml` accordingly.
+The default `config_user.yaml` sets the following executable names for locally installed software. If any executable name differ on your local machine, adjust the value in `config_user.yaml` accordingly.
 
 ```
 software: executable
