@@ -22,7 +22,7 @@ To build our repository template as-is from start to finish, the following proce
 ### Shell vs. IDE
 The instructions for setting up [command line usage](https://github.com/gentzkow/template/wiki/Command-Line-Usage) and building the repository assume you are running Python via shell as opposed to an integrated development environment (IDE) such as [Spyder](https://www.spyder-ide.org/).
 
-If you are using an IDE, it is *critical* to note that environment variables such as **PATH** may be different from those in your system environment. Therefore, the you will need to tailor instructions to be specific for your IDE.
+If you are using an IDE, it is *critical* to note that environment variables such as **PATH** for your IDE may be different from those in your system environment. Therefore, you will need to tailor the setup instructions to be specific for your IDE.
 
 ### Administrator mode
 If you are using Windows, you must run the [GSLab Make library](https://github.com/gentzkow/gslab_make) on administrator mode. To do so, open your terminal/IDE by right clicking and selecting `Run as administrator`.
