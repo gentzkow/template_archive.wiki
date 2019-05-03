@@ -1,4 +1,4 @@
-Our template repository assumes that you have command line usage set up for a variety of applications. This allows us to use the [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) code library to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
+Our template repository assumes that you have command line usage set up for the core tools used in our projects. This allows us to use the [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) code library to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
 
 To set up an application for command line usage, its executable must be added to the system environment variable **PATH** so that your operating system can locate it. We provide instructions on how to add an executable to **PATH** for Mac and Windows.
 
