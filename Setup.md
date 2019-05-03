@@ -37,7 +37,7 @@ We use Python to control the running of code and for many other data building an
 
 Python currently exists in two different development streams, Python 2 (versions numbered 2.X) and Python 3 (versions numbered 3.X). We use Python 3 for our projects and you should make sure you have this version installed.
 
-We have developed some simple Python tools for managing the execution of code in our repositories which are collected in the [gslab_python](https://github.com/gslab-econ/gslab_python) repository. Everyone should have an updated version of these tools installed.
+We have developed some simple Python tools for managing the execution of code in our repositories which are collected in the [`gslab_make`](https://github.com/gentzkow/gslab_make) repository. Everyone should have an updated version of these tools installed.
 
 **Setup Steps:** 
 1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
