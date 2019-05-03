@@ -85,21 +85,7 @@ Two configuration files are placed at the root of every repository: `config.yaml
 
 `config_user.yaml` contains settings and metadata such as local paths that are specific to an individual user and thus should not be committed to Git. In our template repository, this includes local paths to [external dependencies](https://github.com/gentzkow/template/wiki/Repository-Structure#External-Dependencies) as well as executable names for locally installed software. A template named `config_user_template.yaml` is maintained in `setup`. When a user first downloads a repository they should copy this file to the repository root, rename it `config_user.yaml`, and update it with the appropriate local information.
 
-## External Dependencies
-External dependencies refer to any file outside the repository that the code uses as an input. For instance, this can include data files that are too large to be committed directly. Robustly documenting external dependencies is one of our [golden rules](https://github.com/gentzkow/template/wiki/Repository-Structure#golden-rule-3-all-external-dependencies-must-be-robustly-documented) and users should pay special attention to understanding the procedure for this and making sure it is followed faithfully.
-
-The paths to all external dependencies should be specified in `config_user.yaml`. **No script in a module should ever reference a path to an external file directly**. Instead, a module's build script should create symbolic links to the relevant external files in the module's `/external/` directory using the paths specified in `config_user.yaml`. Code in the module can then reference the links in `/external/`.
-
-When specifying external dependencies in `config_user.yaml`, the paths should point to  the top level directory containing the external dependencies. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links within a build script. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
-
-#### Output Local
-A specific instance of external dependencies is when a module creates a large intermediate file that must be stored outside of Github. The following protocol should be used:
-
-- In the module, save the large intermediate file in subdirectory `/output_local/`.
-- Manually store the large intermediate file outside of Github (e.g., on Dropbox), making sure to document when the file was stored as well as the hash of the commit used to generate it.
-- For any downstream modules that use the large intermediate file, follow standard procedure for using an external dependency. Do not reference to the file in `/output_local/`.
-
-## Wiki & Readme
+## Wiki & README
 
 The wiki for a repository can contain administrative documentation such as:
 
@@ -110,7 +96,7 @@ The wiki for a repository can contain administrative documentation such as:
 * Press coverage
 * Account details for any relevant web services
 
-Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, every `/raw/` directory should have its own [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) the provenance of all source files
+Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, every `/raw/` directory should have its own [`readme.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) the provenance of all source files.
 
 ## LFS and .gitattributes
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
