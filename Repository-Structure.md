@@ -47,10 +47,10 @@ In our template repository, we use the following structure as the basis for all 
   - `/code/`: Scripts used to generate outputs.
   - `/input/`: Files or links to files produced in the repository outside the module.
   - `/external/`: Files or links to files outside the repository.
-  - `/temp/`: Temporary files used only within the module that should not be committed
+  - `/temp/`: Temporary files used only within the module that should not be committed.
   - `/log/`: Log files.
-  - `/output/`: Module output committed to the repository
-  - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large)
+  - `/output/`: Module output committed to the repository.
+  - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large).
   - `externals.txt`: File where external dependencies for the module are declared.
   - `inputs.txt`: File where inputs for the module are declared.
   - `make.py`: Build script.
@@ -78,7 +78,7 @@ Our template repository is organized into the following modules:
   - `/lib/`: Contains code libraries used by multiple modules in the repository.
   - `/docs/`: Notes, data use agreements, design documents, and other documentation that is not code
 
-## Configuration files
+## Configuration Files
 Two configuration files are placed at the root of every repository: `config.yaml` and `config_user.yaml`.
 
 `config.yaml` contains all settings and metadata for the repository that can be shared across users. In our template repository, this includes software requirements to check for in `setup/setup_repository.py` as well as maximum allowed file sizes to pass into `gslab_make.check_repo_size`. Metadata that pertains only to a single module can be stored in `config_module.yaml` at the top level of the module.
@@ -92,12 +92,12 @@ The paths to all external dependencies should be specified in `config_user.yaml`
 
 When specifying external dependencies in `config_user.yaml`, the paths should point to  the top level directory containing the external dependencies. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links within a build script. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
 
-#### Output local
+#### Output Local
 A specific instance of external dependencies is when a module creates a large intermediate file that must be stored outside of Github. The following protocol should be used:
 
 - In the module, save the large intermediate file in subdirectory `/output_local/`.
 - Manually store the large intermediate file outside of Github (e.g., on Dropbox), making sure to document when the file was stored as well as the hash of the commit used to generate it.
-- For any downstream modules that use the large intermediate file, follow standard proceodure for using an external dependency. Do not reference to the file in `/output_local/`.
+- For any downstream modules that use the large intermediate file, follow standard procedure for using an external dependency. Do not reference to the file in `/output_local/`.
 
 ## Wiki & Readme
 
@@ -115,7 +115,7 @@ Every repository should contain a README at the root level. This README should c
 ## LFS and .gitattributes
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
 
-To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks data, image, pdf files including those with the following extensions: *.pdf, *.csv, *.dta, *.rda, *.rds, *.png, *.zip. If a repository creates data, image, or other large files that are not included in this list, their extensions should be added to `.gitattributes`.
+To have a file be tracked by Git LFS instead of Git, it must be added to the `.gitattributes` file. The default `.gitattributes` for the template repository tracks data, image, and PDF files including those with the following extensions: `*.pdf`, `*.csv`, `*.dta`, `*.rda`, `*.rds`, `*.png`, `*.zip`. If a repository creates data, image, or other large files that are not included in this list, their extensions should be added to `.gitattributes`.
 
 ## .gitignore
-Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores files including `config_user.yaml`, `/external/` and `/input/` subdirectories (they should contain symbolic links, which can be automatically created via `gslab_make`), `/output_local/` subdirectories (they contain large outputs that will be stored outside of Github), and intermediate /temporary files such as *.pyc files created by Python and *.Rhistory files created by R.
+Often times, we do not want to commit a file to Git. For instance, we would not want to commit large outputs that we anticipate storing to Dropbox. The default `.gitignore` for the template repository ignores files including `config_user.yaml`, `/external/` and `/input/` subdirectories (they should contain symbolic links, which can be automatically created via `gslab_make`), `/output_local/` subdirectories (they contain large outputs that will be stored outside of Github), and intermediate/temporary files such as `*.pyc` files created by Python and `*.Rhistory` files created by R.
