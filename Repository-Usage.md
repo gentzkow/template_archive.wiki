@@ -1,7 +1,4 @@
-## Building
-**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode).**
-
-To build the repository as-is from start to finish, the following procedure should be implemented:
+To build our repository template as-is from start to finish, the following procedure should be implemented:
 
 1. From the `data` subdirectory, run the following bash command in a terminal:
    ```
@@ -18,12 +15,14 @@ To build the repository as-is from start to finish, the following procedure shou
    python make.py
    ```
 
+**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode).**
+
 ## Python Environment
 
 ### Shell vs. IDE
-The instructions for setting up [command line usage](https://github.com/gentzkow/template/wiki/Command-Line-Usage) and [building the repository](https://github.com/gentzkow/template/wiki/Repository-Usage#Building) assume you are running Python via shell as opposed to an integrated development environment (IDE) such as [Spyder](https://www.spyder-ide.org/).
+The instructions for setting up [command line usage](https://github.com/gentzkow/template/wiki/Command-Line-Usage) and building the repository assume you are running Python via shell as opposed to an integrated development environment (IDE) such as [Spyder](https://www.spyder-ide.org/).
 
-If you are using an IDE, it is *critical* to note that environment variables such as **PATH** may be different from those in your system environment. Therefore, following the instructions in this **README** does not necesarily guarantee that `gslab_make` will work with your IDE.
+If you are using an IDE, it is *critical* to note that environment variables such as **PATH** may be different from those in your system environment. Therefore, the you will need to tailor instructions to be specific for your IDE.
 
 ### Administrator mode
 If you are using Windows, you must run `gslab_make` on administrator mode. To do so, open your terminal/IDE by right clicking and selecting `Run as administrator`.
