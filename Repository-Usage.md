@@ -1,5 +1,5 @@
 ## Building
-**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode).
+**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode).**
 
 To build the repository as-is from start to finish, the following procedure should be implemented:
 
