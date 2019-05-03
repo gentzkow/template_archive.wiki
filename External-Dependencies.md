@@ -12,7 +12,7 @@ The paths to all external files should be specified in `config_user.yaml`. **No 
 
 When specifying external files in `config_user.yaml`, the paths should point to the top level directory containing the external files. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links within a build script. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
 
-## Output Local
+### Output Local
 A specific instance of external dependencies is when a module creates a large intermediate file that must be stored outside of Github. The following protocol should be used:
 
 - In the module, save the large intermediate file in subdirectory `/output_local/`.
