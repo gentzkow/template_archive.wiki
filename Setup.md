@@ -41,7 +41,7 @@ We have developed some simple Python tools for managing the execution of code in
 
 **Setup Steps:** 
 1. All Mac / Linux machines and many Windows machines come with Python installed. You can confirm whether it is by going to a terminal / bash window and typing `python`. If it is installed, you should see a welcome message indicating the version of Python (you can type `quit()` to exit). If it is not installed, or if you only have the 2.X version, you can install the most recent version [here](https://www.python.org/getit/). 
-2. [Install the GSLab Make Library](https://github.com/gentzkow/gslab_make).
+2. [Install the GSLab Make library](https://github.com/gentzkow/gslab_make).
 
 ### LyX
 
