@@ -13,7 +13,7 @@ By default, our template repository assumes the following executable names for t
    Stata       : statamp (will need to be updated if using a version of Stata that is not Stata-MP)
    ```
 
-While these are the typical executable names for Mac, it is possible that they may differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [Config](https://github.com/gentzkow/template/wiki/Config) page.
+While these are the standard executable names for Mac, it is possible that they may differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [Config](https://github.com/gentzkow/template/wiki/Config) page.
 
 To check if an application is setup for command line usage, type `which executable` into a terminal. If no path appears, then the application is not setup for command line usage. To add the executable of an application to **PATH**:
 
