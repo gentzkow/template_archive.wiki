@@ -25,7 +25,7 @@ The instructions for setting up [command line usage](https://github.com/gentzkow
 If you are using an IDE, it is *critical* to note that environment variables such as **PATH** may be different from those in your system environment. Therefore, the you will need to tailor instructions to be specific for your IDE.
 
 ### Administrator mode
-If you are using Windows, you must run `gslab_make` on administrator mode. To do so, open your terminal/IDE by right clicking and selecting `Run as administrator`.
+If you are using Windows, you must run the [GSLab Make library](https://github.com/gentzkow/gslab_make) on administrator mode. To do so, open your terminal/IDE by right clicking and selecting `Run as administrator`.
 
 To permanently set up your terminal/IDE to run as administrator mode:
 
