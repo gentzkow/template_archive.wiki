@@ -21,7 +21,7 @@ To build the repository as-is from start to finish, the following procedure shou
 ## Python Environment
 
 ### Shell vs. IDE
-Instructions in this **README** assume you are running Python via shell as opposed to an integrated development environment (IDE) such as [Spyder](https://www.spyder-ide.org/). Thus, the instructions are tailored for setting up your system environment.
+The instructions for setting up [command line usage](https://github.com/gentzkow/template/wiki/Command-Line-Usage) and [building the repository](https://github.com/gentzkow/template/wiki/Repository-Usage#Building) assume you are running Python via shell as opposed to an integrated development environment (IDE) such as [Spyder](https://www.spyder-ide.org/).
 
 If you are using an IDE, it is *critical* to note that environment variables such as **PATH** may be different from those in your system environment. Therefore, following the instructions in this **README** does not necesarily guarantee that `gslab_make` will work with your IDE.
 
