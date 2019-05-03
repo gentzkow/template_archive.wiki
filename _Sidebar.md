@@ -11,5 +11,6 @@
 * [Issues](https://github.com/gentzkow/template/wiki/Issues)
 * [Workflow](https://github.com/gentzkow/template/wiki/Workflow)
 * [Repository Structure](https://github.com/gentzkow/template/wiki/Repository-Structure)
+* [Repository Usage](https://github.com/gentzkow/template/wiki/Repository-Usage)
 * [Coding Principles](https://github.com/gentzkow/template/wiki/Coding-Principles)
 * [Paper Production](https://github.com/gentzkow/template/wiki/Paper-Production)
