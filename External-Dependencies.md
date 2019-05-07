@@ -5,7 +5,7 @@ Frequently, producing output requires using code libraries that do not come with
 
 For code libraries supported by official software repositories (e.g., [PyPi](https://pypi.org/) for Python, [CRAN](https://cran.r-project.org/) for R, and [SSC](https://www.stata.com/support/ssc-installation/) for Stata), add the name of code library to the appropriate script in `/setup/` (i.e., `requirements.txt` for Python, `setup_r.R` for R, and `setup_stata.do` for Stata).
 
-For code libraries unsupported by official software repositories, save the code library to `/lib/`. Code libraries saved in `/lib/` should contain a `readme.txt` containing provenance information.
+For code libraries unsupported by official software repositories, save the code library to `/lib/`. Code libraries saved in `/lib/` should contain a `README.txt` containing provenance information.
 
 ## External files
 The paths to all external files should be specified in `config_user.yaml`. **No script in a module should ever reference a path to an external file directly**. Instead, a module's build script should create symbolic links to the relevant external files in the module's `/external/` directory using the paths specified in `config_user.yaml`. Code in the module can then reference the links in `/external/`.
