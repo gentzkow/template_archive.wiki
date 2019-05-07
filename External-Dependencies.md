@@ -3,7 +3,7 @@ External dependencies refer to any file outside the repository that the code use
 ## External code libraries
 Frequently, producing output requires using code libraries that do not come with the standard installation of a software. External code libraries should be properly documented to guarantee replicability. 
 
-For code libraries supported by official software repositories (e.g., [PyPi](https://pypi.org/) for Python, [CRAN](https://cran.r-project.org/) for R, and [SSC](https://www.stata.com/support/ssc-installation/) for Stata), add the name of code library to the appropriate script in `/setup/` (`requirements.txt` for Python, `setup_r.R` for R, and `setup_stata.do` for Stata).
+For code libraries supported by official software repositories (e.g., [PyPi](https://pypi.org/) for Python, [CRAN](https://cran.r-project.org/) for R, and [SSC](https://www.stata.com/support/ssc-installation/) for Stata), add the name of code library to the appropriate script in `/setup/` (i.e., `requirements.txt` for Python, `setup_r.R` for R, and `setup_stata.do` for Stata).
 
 For code libraries unsupported by official software repositories, save the code library to `/lib/`. Code libraries saved in `/lib/` should contain a `readme.txt` containing provenance information.
 
