@@ -15,7 +15,7 @@ To build our repository template as-is from start to finish, the following proce
    python make.py
    ```
 
-**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode). This is creating a symbolic link in Windows requires administrator privileges. **
+**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode). This is creating a symbolic link in Windows requires administrator privileges.**
 
 ## Python Environment
 
