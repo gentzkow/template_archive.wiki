@@ -43,6 +43,9 @@ A module is a self-contained unit whose output can always be reproduced by runni
 In our template repository, we use the following structure as the basis for all of our modules:
 
 #### Standard Module Structure
+  - `make.py`: Build script.
+  - `input.txt`: File where inputs for the module are declared.
+  - `external.txt`: File where external dependencies for the module are declared.
   - `/code/`: Scripts used to generate outputs.
   - `/input/`: Files or links to files produced in the repository outside the module.
   - `/external/`: Files or links to files outside the repository.
@@ -50,9 +53,7 @@ In our template repository, we use the following structure as the basis for all 
   - `/log/`: Log files.
   - `/output/`: Module output committed to the repository.
   - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large). See [here](https://github.com/gentzkow/template/wiki/External-Dependencies) for output local protocol.
-  - `externals.txt`: File where external dependencies for the module are declared.
-  - `inputs.txt`: File where inputs for the module are declared.
-  - `make.py`: Build script.
+
 
 To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should preferably exist as uncommitted symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`. One exception is for [`paper_slides`](https://github.com/gentzkow/template/wiki/Repository-Structure#Standard-Modules), where copies of the inputs and external dependencies may be created and committed to facilitate easier LyX compilation.
 
