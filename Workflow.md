@@ -36,12 +36,6 @@ The description / first comment of the pull request should begin with a line tha
 
 The pull request should be assigned to the assignee of the original issue.
 
-## Merge
-
-When peer review is complete, the output is finalized, and issue-specific content like the `/issue/` subdirectory has been deleted, the issue branch should be merged back to `master` using a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/). You can normally perform this merge automatically from the pull request page on Github.
-
-Once the merge is complete, you should delete the issue branch. 
-
 ## Peer Review
 
 Any issue that involves substantial changes to code should be peer reviewed by at least one other lab member, typically an RA. It is ultimately up to the assignee's discretion whether or not to send the issue for peer review.
@@ -56,6 +50,12 @@ The job of the peer reviewer is to verify that:
 It is not typically the job of the peer reviewer to go over every detail of the output and every line of code. While commenting on fine points of code style from time to time is fine, for example, this should not be the primary content of the peer review. When requesting peer review the assignee can request feedback in addition to the above: e.g., particular code or results that need a careful check. 
 
 All peer review comments should be made on the pull request itself, not on the original issue. Revision to the code and other files in the repository as part of the peer review process shall be made in the original issue branch (`issueXXX_description`). The pull request will automatically track changes made in the branch.
+
+## Merge
+
+When peer review is complete, the output is finalized, and issue-specific content like the `/issue/` subdirectory has been deleted, the issue branch should be merged back to `master` using a [__squash__ merge](https://help.github.com/articles/about-pull-request-merge-squashing/). You can normally perform this merge automatically from the pull request page on Github.
+
+Once the merge is complete, you should delete the issue branch. 
 
 ## Exceptions to Standard Workflow
 
