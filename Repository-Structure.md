@@ -65,7 +65,7 @@ In our repository template, build scripts are written in Python and always named
 
 For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](SCons).
 
-## Standard Modules
+## Standard Repository Structure
 
 Our template repository is organized into the following modules:
 
