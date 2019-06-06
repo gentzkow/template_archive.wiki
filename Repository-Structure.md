@@ -55,7 +55,7 @@ In our template repository, we use the following structure as the basis for all 
   - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large). See [here](https://github.com/gentzkow/template/wiki/External-Dependencies) for output local protocol.
 
 
-To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should preferably exist as uncommitted symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `inputs.txt` and `externals.txt`. One exception is for [`paper_slides`](https://github.com/gentzkow/template/wiki/Repository-Structure#Standard-Modules), where copies of the inputs and external dependencies may be created and committed to facilitate easier LyX compilation.
+To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should preferably exist as uncommitted symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `input.txt` and `external.txt`. One exception is for [`paper_slides`](https://github.com/gentzkow/template/wiki/Repository-Structure#Standard-Modules), where copies of the inputs and external dependencies may be created and committed to facilitate easier LyX compilation.
 
 ## Build Scripts
 
