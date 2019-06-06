@@ -79,7 +79,7 @@ Our template repository is organized into the following modules:
 
 `/raw/` is a repository-wide location for *all* raw source files and any associated documentation. `/raw/` should additionally include a `README.txt` with the following information: (i) name and description of the raw source files; (ii) when and where the raw source files were obtained; (iii) the original form of the raw source files if any modifications were made. The template includes an example `README.txt` file; you should follow the format of this file by default.
 
-For more complex projects, you may wish to further organize the contents of a module into submodules (e.g., having `/descriptive/` and `/estimation/` under `/analysis/`). In such cases, each submodule should function as an independent [module](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) and the parent module may be left without a build script.
+For more complex projects, you may wish to further organize the contents of a module into submodules (e.g., having `/descriptive/` and `/estimation/` under `/analysis/`). In such cases, each submodule should function as an [independent module with its own build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Modules) and the parent module can be left empty.
 
 ## Configuration Files
 Two configuration files are placed at the root of every repository: `config.yaml` and `config_user.yaml`.
