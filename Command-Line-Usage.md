@@ -25,7 +25,7 @@ To check if an application is setup for command line usage, type `which executab
    nano .bash_profile
    ```
 
-3. The [Nano editor](https://wiki.gentoo.org/wiki/Nano/Basics_Guide) should appear in your terminal. Type in the path to the executable into the Nano editor in the following format `export PATH="$PATH:path_to_executable` where `path_to_executable` refers to the full path of the *directory* containing the executable. 
+3. The [Nano editor](https://wiki.gentoo.org/wiki/Nano/Basics_Guide) should appear in your terminal. Type in the path to the executable into the Nano editor in the following format `export PATH="$PATH:path_to_executable"` where `path_to_executable` refers to the full path of the *directory* containing the executable. 
 
    For example, if your Stata executable was located in `/Applications/Stata/StataMP.app/Contents/MacOS/statamp`, you would want to type in the following text into the Nano editor: `export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"`.
 
