@@ -27,8 +27,12 @@ If you are using an IDE, it is *critical* to note that environment variables suc
 ### Administrator mode
 If you are using Windows, you must run the [GSLab Make library](https://github.com/gentzkow/gslab_make) on administrator mode. To do so, open your terminal/IDE by right clicking and selecting `Run as administrator`.
 
+<img src="https://user-images.githubusercontent.com/40323298/60305443-65903280-98f1-11e9-8885-a70342ea0d60.gif"  width="50%" height="50%">
+
 To permanently set up your terminal/IDE to run as administrator mode:
 
 1. Right click on the shortcut for your terminal/IDE and select `Properties`. 
 2. Click `Advanced` and check `Run as administrator`.
 3. Click `OK`.
+
+<img src="https://user-images.githubusercontent.com/40323298/60305489-83f62e00-98f1-11e9-9a45-8f93fbdeff7d.gif"  width="65%" height="65%">
