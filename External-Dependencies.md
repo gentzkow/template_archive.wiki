@@ -14,13 +14,15 @@ When specifying external files in `config_user.yaml`, the paths should point to 
 
 #### Example
 
-Suppose you want to use external data from Dropbox in a module. First, you would add the Dropbox path to your `config_user.yaml`.
+Suppose you want to use external data from Dropbox in a module. First, you would add the Dropbox path to your `config_user.yaml`. In this case, we will add the Dropbox path to the key `dropbox`.
 
 ![example-1](https://user-images.githubusercontent.com/40323298/60401153-3583a200-9b32-11e9-98b0-f2008628be16.PNG)
 
 Then, in the module, include in an `external.txt` file the following line:
 
 ![example-2](https://user-images.githubusercontent.com/40323298/60401152-34eb0b80-9b32-11e9-8825-fa20d1586a70.PNG)
+
+Our source is `{dropbox}`. The curly brackets here tell the `make.py` script to substitute `{dropbox} for the value under the key `dropbox` in `config_user.yaml` (in this case `C:\Users\Zong\Dropbox\). Had our source been `{dropbox}\folder\`, then the `make.py` script would use `C:\Users\Zong\Dropbox\folder`.\
 
 Now run your `make.py` script, which will generate the appropriate symbolic link.
 
