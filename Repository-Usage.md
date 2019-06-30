@@ -38,4 +38,4 @@ To permanently set up your terminal/IDE to run as administrator mode:
 2. Click `Advanced` and check `Run as administrator`.
 3. Click `OK`.
 
-<img src="https://user-images.githubusercontent.com/40323298/60400488-2c420780-9b29-11e9-8e8e-4e6d8415d473.gif"  width="65%" height="65%">
+<img src="https://user-images.githubusercontent.com/40323298/60400488-2c420780-9b29-11e9-8e8e-4e6d8415d473.gif"  width="60%" height="60%">
