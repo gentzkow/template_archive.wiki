@@ -31,6 +31,16 @@ To check if an application is setup for command line usage, type `which executab
 
 4. Save and exit the Nano editor by pressing CTRL + X, Y, and enter.
 
+#### Sample .bash_profile
+
+```
+export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"
+export PATH="$PATH:/Applications/R.app/Contents/MacOS"
+export PATH="$PATH:/Applications/Lyx.app/Contents/MacOS"
+
+export PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
+```
+
 ## Windows
 By default, our template repository assumes the following executable names for the following applications:
 ```
