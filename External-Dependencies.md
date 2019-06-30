@@ -12,6 +12,20 @@ The paths to all external files should be specified in `config_user.yaml`. **No 
 
 When specifying external files in `config_user.yaml`, the paths should point to the top level directory containing the external files. Additional pathing to individual files/subdirectories should instead be specified when creating symbolic links within a build script. The motivation behind this is to accurately reflect that it is the location of the top level directory, not the contents of the top level directory, that is user-specific.
 
+#### Example
+
+Suppose you want to use external data from Dropbox in a module. First, you would add the Dropbox path to your `config_user.yaml`.
+
+![example-1](https://user-images.githubusercontent.com/40323298/60401153-3583a200-9b32-11e9-98b0-f2008628be16.PNG)
+
+Then, in the module, include in an `external.txt` file the following line:
+
+![example-2](https://user-images.githubusercontent.com/40323298/60401152-34eb0b80-9b32-11e9-8825-fa20d1586a70.PNG)
+
+Now run your `make.py` script, which by default will include the following lines of code:
+
+![example-3](https://user-images.githubusercontent.com/40323298/60401151-34eb0b80-9b32-11e9-91ff-a716c869d600.PNG)
+
 ## External Outputs
 
 It is possible that you may wish to save the outputs of your project external to its Github repository (e.g., on Dropbox). When saving an external output, it is important to **always** record the following information: (i) in the external directory where the output file is saved, include documentation containing when the file was saved as well as the repository and commit hash used to generate it, (ii) in the repository generating the output file, include documentation containing where the file is externally saved as well as its size and last modification date.
