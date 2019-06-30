@@ -22,7 +22,7 @@ Then, in the module, include in an `external.txt` file the following line:
 
 ![example-2](https://user-images.githubusercontent.com/40323298/60401152-34eb0b80-9b32-11e9-8825-fa20d1586a70.PNG)
 
-Now run your `make.py` script, which by default will include the following lines of code:
+Now run your `make.py` script, which will generate the appropriate symbolic link.
 
 ![example-3](https://user-images.githubusercontent.com/40323298/60401151-34eb0b80-9b32-11e9-91ff-a716c869d600.PNG)
 
