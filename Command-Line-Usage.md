@@ -74,7 +74,7 @@ To check if an application is setup for command line usage, type `where executab
 3. Click on `Environment Variables`. You should see a panel that is labeled `User Variables`. In the panel, click on the variable called `Path`.
 4. Click on `Edit`. Click on `New`.
 
-<img src="https://user-images.githubusercontent.com/40323298/60400703-8db7a580-9b2c-11e9-9994-81e1210c18e7.gif"  width="75%" height="75%">
+<img src="https://user-images.githubusercontent.com/40323298/60400781-9361bb00-9b2d-11e9-9a5f-6e14e9289355.gif"  width="75%" height="75%">
 
 5. Type in the full path of the *directory* containing the executable.
 
