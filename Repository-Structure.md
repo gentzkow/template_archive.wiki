@@ -106,8 +106,8 @@ latex: latex
 The wiki for a repository can contain administrative documentation such as:
 
 * Longer-term ideas and todos
-* Notes from team meetings, seminar presentations, and etc.
-* Correspondence with outside parties
+* [Notes from team meetings, seminar presentations, and etc.](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature#Notes)
+* [Correspondence with outside parties](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature#Notes)
 * Status updates and replies for journal submissions
 * Press coverage
 * Account details for any relevant web services
