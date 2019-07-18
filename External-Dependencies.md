@@ -42,3 +42,5 @@ A specific instance of needing external outputs is when a module creates a large
 1. In the module, save the large intermediate file in subdirectory `/output_local/`.
 2. Manually save the large intermediate file outside of the repository (e.g., on Dropbox), making sure to save the required documentation.
 3. For any downstream modules that use the large intermediate file, follow standard procedure for using an [external file as a dependency](https://github.com/gentzkow/template/wiki/External-Dependencies#External-Files). Do not reference to the file in `/output_local/`.
+
+ADD DISCUSSION [HERE](https://github.com/gentzkow/template/issues/21#issuecomment-491928277)
