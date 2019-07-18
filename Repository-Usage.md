@@ -5,7 +5,9 @@ To build our repository template as-is from start to finish, the following proce
    python run_all.py
    ````
 
-Alternatively, the following procedure can be implemented instead.
+**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode). This is because creating a symbolic link in Windows requires administrator privileges.**
+
+It is also possible to run only specific modules. For example, to build the repository template running each module individually, the following procedure can be implemented instead:
 
 1. From the `data` subdirectory, run the following bash command in a terminal:
    ```
@@ -22,7 +24,9 @@ Alternatively, the following procedure can be implemented instead.
    python make.py
    ```
 
-**If you are using Windows, you will need to run all bash commands in [administrator mode](https://github.com/gentzkow/template/wiki/Repository-Usage#Administrator-mode). This is because creating a symbolic link in Windows requires administrator privileges.**
+In certain situations, it may be practical to only run certain modules. For example, a user may wish to make language changes to the paper for a project and only rerun `paper_slides`. In such cases, it is **critical** that users run not just the target module, but all downstream modules that rely on the target module. 
+
+[To reiterate golden rule #2: important commits must follow a complete run of the relevant build scripts](https://github.com/gentzkow/template/wiki/Repository-Structure#golden-rule-2-important-commits-must-follow-a-complete-run-of-the-relevant-build-scripts). To absolutely guarantee replicability, build the complete repository from start to finish.
 
 ## Python Environment
 
