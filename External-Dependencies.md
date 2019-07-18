@@ -37,7 +37,7 @@ Now, when you want to refer to the external file, use `external/dropbox/file`.
 It is possible that you may wish to save the outputs of your project external to its Github repository (e.g., on Dropbox). When saving an external output, it is important to **always** record the following information: (i) in the external directory where the output file is saved, include documentation containing when the file was saved as well as the repository and commit hash used to generate it, (ii) in the repository generating the output file, include documentation containing where the file is externally saved as well as its size and last modification date.
 
 ### Output Local
-A specific instance of needing external outputs is when a module creates a large intermediate file that must be stored outside of Github. The following protocol should be used:
+A specific instance of needing external outputs is when a module creates a large intermediate file that must be stored outside of Github. A general rule of thumb is that any intermediate file over 100 megabytes should be stored outside of Github. The following protocol should be used:
 
 1. In the module, save the large intermediate file in subdirectory `/output_local/`.
 2. Manually save the large intermediate file outside of the repository (e.g., on Dropbox), making sure to save the required documentation.
