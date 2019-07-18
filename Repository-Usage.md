@@ -1,6 +1,7 @@
 To build our repository template as-is from start to finish, the following procedure should be implemented:
 
 1. From the root of the repository, run the following bash command in a terminal:
+
    ```
    python run_all.py
    ````
@@ -10,16 +11,19 @@ To build our repository template as-is from start to finish, the following proce
 It is also possible to run only specific modules. For example, to build the repository template running each module individually, the following procedure can be implemented instead:
 
 1. From the `data` subdirectory, run the following bash command in a terminal:
+
    ```
    python make.py
    ```
 
 2. From the `analysis` subdirectory, run the following bash command in a terminal:
+
    ```
    python make.py
    ```
 
 3. From the `paper_slides` subdirectory, run the following bash command in a terminal:
+
    ```
    python make.py
    ```
