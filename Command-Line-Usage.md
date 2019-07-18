@@ -25,6 +25,8 @@ To check if an application is setup for command line usage, type `which executab
    nano .bash_profile
    ```
 
+   `touch` tells your OS to create `.bash_profile` if one does not already exist. `nano` tells your OS to open `.bash_profile` with Nano.
+
 3. The [Nano editor](https://wiki.gentoo.org/wiki/Nano/Basics_Guide) should appear in your terminal. Type in the path to the executable into the Nano editor in the following format `export PATH="$PATH:path_to_executable"` where `path_to_executable` refers to the full path of the *directory* containing the executable. 
 
    For example, if your Stata executable was located in `/Applications/Stata/StataMP.app/Contents/MacOS/statamp`, you would want to type in the following text into the Nano editor: `export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"`.
@@ -33,12 +35,13 @@ To check if an application is setup for command line usage, type `which executab
 
 #### Sample .bash_profile
 
+Below is a sample `.bash_profile`. 
 ```
 export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"
 export PATH="$PATH:/Applications/R.app/Contents/MacOS"
 export PATH="$PATH:/Applications/Lyx.app/Contents/MacOS"
 
-export PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
+export PATH="/Library/Frameworks/Python.framework/Versions/3.7/bin:${PATH}"
 ```
 
 ## Windows
