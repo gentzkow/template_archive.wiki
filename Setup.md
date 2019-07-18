@@ -45,7 +45,7 @@ We have developed some simple Python tools for managing the execution of code in
 
 ### LyX
 
-We use LyX as our front end Latex editor for most projects. Documentation is on the main page [here](https://www.lyx.org/). Note that you will need to install a TeX system such as MiKTeX on Windows or MacTex on Mac OS before installing the LyX software itself. Instructions for this are on the LyX download page.
+We use LyX as our front end LaTeX editor for most projects. Documentation is on the main page [here](https://www.lyx.org/). Note that you will need to install a TeX system such as MiKTeX on Windows or MacTex on Mac OS before installing the LyX software itself. Instructions for this are on the LyX download page.
 
 **Setup Steps:** [Install LyX](https://www.lyx.org/Download)
 
