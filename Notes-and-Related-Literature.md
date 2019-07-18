@@ -20,3 +20,4 @@ Notes
 
 ## Related Literature
 
+Related literature for a project should be saved on Dropbox under a folder titled `Literature`. Do not save related literature in the project repository for XXX.
