@@ -16,7 +16,7 @@ When specifying external files in `config_user.yaml`, the paths should point to 
 
 Suppose you want to use external data from Dropbox in a module. First, you would add the Dropbox path to your `config_user.yaml`. In this case, we will add the Dropbox path to the key `dropbox`.
 
-![example-1](https://user-images.githubusercontent.com/40323298/60401153-3583a200-9b32-11e9-98b0-f2008628be16.PNG)
+![example-1](https://user-images.githubusercontent.com/40323298/61429168-1038b700-a8da-11e9-8b8a-a25b784cb032.PNG)
 
 Then, in the module you wish to use the external data, include in the `external.txt` file the following line:
 
