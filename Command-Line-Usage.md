@@ -35,7 +35,8 @@ To check if an application is setup for command line usage, type `which executab
 
 #### Sample .bash_profile
 
-Below is a sample `.bash_profile`. 
+Below is a sample `.bash_profile` including the typical paths to Stata, R, LyX, and Python. It is possible that the paths on your computer may differ.
+ 
 ```
 export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"
 export PATH="$PATH:/Applications/R.app/Contents/MacOS"
