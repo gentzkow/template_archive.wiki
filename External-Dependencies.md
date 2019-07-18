@@ -22,7 +22,7 @@ Then, in the module you wish to use the external data, include in the `external.
 
 ![example-2](https://user-images.githubusercontent.com/40323298/60401152-34eb0b80-9b32-11e9-8825-fa20d1586a70.PNG)
 
-Our source is `{dropbox}`. The curly brackets here tell the `make.py` script to substitute `{dropbox} for the value under the key `dropbox` in `config_user.yaml` (in this case `C:\Users\Zong\Dropbox\). Had our source been `{dropbox}\folder\`, then the `make.py` script would use `C:\Users\Zong\Dropbox\folder`.
+Our source is `{dropbox}`. The curly brackets here tell the `make.py` script to substitute `{dropbox}` for the value under the key `dropbox` in `config_user.yaml` (in this case `path_to_dropbox`). Had our source been `{dropbox}\folder\`, then the `make.py` script would use `path_to_dropbox\folder`.
 
 Our destination is `dropbox`. This creates a symbolic link in `external` called `dropbox` that references to the source (i.e., `C:\Users\Zong\Dropbox\`) 
 
