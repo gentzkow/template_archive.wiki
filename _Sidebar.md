@@ -5,10 +5,9 @@
 ---
 
 ### RA Manual
-* [Setup](https://github.com/gentzkow/template/wiki/Setup)
-* [Issues](https://github.com/gentzkow/template/wiki/Issues)
-* [Workflow](https://github.com/gentzkow/template/wiki/Workflow)
-* [Notes and Related Literature](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature)
-* [Paper Production](https://github.com/gentzkow/template/wiki/Paper-Production)
-
+* [Introduction](https://github.com/gentzkow/template/wiki/Introduction)
+* [Repository Structure](https://github.com/gentzkow/template/wiki/Repository-Structure)
+* [Repository Usage](https://github.com/gentzkow/template/wiki/Repository-Usage)
+* [Command Line Usage](https://github.com/gentzkow/template/wiki/Command-Line-Usage)
+* [External Dependencies](https://github.com/gentzkow/template/wiki/External-Dependencies)
 
