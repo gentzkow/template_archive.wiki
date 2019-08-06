@@ -1,12 +1,14 @@
-[Home](https://github.com/gentzkow/ra-manual/wiki)
+[Home](https://github.com/gentzkow/template/wiki)
 
-[Project Outline](https://github.com/gentzkow/ra-manual/wiki/Project-Outline)
+[Project Outline](https://github.com/gentzkow/template/wiki/Project-Outline)
 
 ---
 
 ### RA Manual
-* [Setup](https://github.com/gentzkow/ra-manual/wiki/Setup)
-* [Issues](https://github.com/gentzkow/ra-manual/wiki/Issues)
-* [Workflow](https://github.com/gentzkow/ra-manual/wiki/Workflow)
-* [Notes and Related Literature](https://github.com/gentzkow/ra-manual/wiki/Notes-and-Related-Literature)
-* [Paper Production](https://github.com/gentzkow/ra-manual/wiki/Paper-Production)
+* [Setup](https://github.com/gentzkow/template/wiki/Setup)
+* [Issues](https://github.com/gentzkow/template/wiki/Issues)
+* [Workflow](https://github.com/gentzkow/template/wiki/Workflow)
+* [Notes and Related Literature](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature)
+* [Paper Production](https://github.com/gentzkow/template/wiki/Paper-Production)
+
+
