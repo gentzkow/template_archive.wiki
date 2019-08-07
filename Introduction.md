@@ -1,4 +1,4 @@
-Welcome to GSLab!
+Welcome to the GSLab 
 
 This manual collects a set of procedures we have found productive in organizing research projects. They are designed to be general enough to be used by the core team in our lab, by teams in other labs we collaborate with, and by outside researchers. Material that is more specific to the core GSLab team at Stanford is presented in appendices.
 
