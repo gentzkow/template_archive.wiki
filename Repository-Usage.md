@@ -54,3 +54,10 @@ To permanently set up your terminal/IDE to run as administrator mode:
 3. Click `OK`.
 
 <img src="https://user-images.githubusercontent.com/40323298/60400488-2c420780-9b29-11e9-8e8e-4e6d8415d473.gif"  width="60%" height="60%">
+
+---
+Commits should normally involve changes to code in only one [module](https://github.com/gentzkow/template/wiki/Repository-Structure#modules). 
+
+Any commit that involves changes to code should happen immediately after running a directory's build script (`make.py`). If you do not wish to run all components of a directory you can comment out those components in `make.py` before running it. Exceptions to this rule can be made for minor edits that do not affect the substance of the code (e.g., editing a comment) or in cases where you wish to commit work in progress that is not ready to run; in these cases, your commit message should indicate that the build script was not run (e.g., "make.py not run on this commit"). 
+
+Commits of these types must follow complete runs of `make.py` with nothing commented out: (i) anything merged to `master`; (ii) any commit that defines a final issue deliverable; (iii) the final commit before a pull request.
