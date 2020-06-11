@@ -1,11 +1,14 @@
-[To-dos](https://github.com/gentzkow/template/issues/9#issuecomment-444698989)
+To-dos
 
-* [ ] Create more detailed example scripts for `template`
-* [ ] Have lab members test `template` (on different computing environments) and try to break it
-* [X] Refactor `tablefill` and `textfill`
+* [ ] Finish creating more detailed example scripts for `template`
+* [ ] Continue having lab members test `template` (on different computing environments) and try to break it
+* [ ] Finish refactoring `textfill`
+* [ ] Continue adding unit tests and improve exception checks for unit tests intended to fail
 * [ ] Consider adding minimum versions for required software (Python, Stata, R, Lyx, etc.)
-* [ ] Add top level /examples/ directory containing modules illustrating lots of different use cases. Consider making the main repository modules use only Python + Latex and then use the /examples/ to illustrate Stata, R, Lyx, as well as other things like Matlab, etc. that we want to support.
-* [ ] Remove `gslab_make` from `gslab_python`
+* [ ] Add top level /examples/ directory containing modules illustrating lots of different use cases. Consider making the main repository modules use only Python + Latex and then use the /examples/ to illustrate Stata, R, Lyx, as well as other things like Matlab, etc. that we want to support
+* [ ] Create version of repository that that only uses Stata and LyX
+* [ ] Iterate on and improve `get_modified_sources` and `check_module_size`
+* [ ] Create Python tool to map out module dependencies on other modules
 
 See also "[MG Template Notes](https://www.evernote.com/l/AAShbTUuKCdBFJU7XCeoeUyJzQw81Pb5mIU)" in Evernote.
 
