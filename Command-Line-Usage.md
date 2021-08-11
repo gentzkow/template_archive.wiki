@@ -1,4 +1,4 @@
-Our template repository assumes that you have command line usage set up for the core tools used in our projects. This allows us to use the [GSLab Make library](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
+Our template repository assumes that you have command line usage set up for the core tools used in our projects. This allows us to use the [GSLab Make library](https://github.com/gslab-econ/gslab_make) to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
 
 To set up an application for command line usage, its executable must be added to the system environment variable **PATH** so that your operating system can locate it. We provide instructions on how to add an executable to **PATH** for [Mac](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Mac) and [Windows](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Windows).
 
@@ -10,7 +10,7 @@ By default, our template repository assumes the following executable names for t
    git-lfs     : git-lfs
    LyX         : lyx
    R           : Rscript
-   Stata       : statamp (will need to be updated if using a version of Stata that is not Stata-MP)
+   Stata       : stata-mp (will need to be updated if using a version of Stata that is not Stata-MP)
    ```
 
 While these are the standard executable names for Mac, it is possible that they may differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
