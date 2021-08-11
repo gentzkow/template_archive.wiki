@@ -8,7 +8,7 @@ There are two key rules that are the bedrock of reproducibility.
 
 #### Golden Rule #1: Important commits must follow a complete run of the relevant build scripts
 
-Important commits are any commit or merge to `master`, any commit that defines a final issue deliverable, and the final commit before a pull request. See discussion on the [Workflow](https://github.com/gentzkow/template/wiki/Workflow) page [here](https://github.com/gentzkow/template/wiki/Workflow#commit).
+Important commits are any commit or merge to `master`, any commit that defines a final issue deliverable, and the final commit before a pull request. See discussion on the [Workflow](https://github.com/gslab-econ/ra-manual/wiki/Workflow) page.
 
 This is our version of the "[one rule](https://guides.github.com/introduction/flow/)" of Github Flow -- that anything in the `master` branch is deployable. 
 
@@ -55,15 +55,15 @@ In our template repository, we use the following structure as the basis for all 
   - `/output_local/`: Module output used outside the module but not committed (e.g., because the files are too large). See [here](https://github.com/gentzkow/template/wiki/External-Dependencies) for output local protocol.
 
 
-To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should preferably exist as uncommitted symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automatically create symbolic links using the information contained in `input.txt` and `external.txt`. One exception is for [`paper_slides`](https://github.com/gentzkow/template/wiki/Repository-Structure#Standard-Modules), where copies of the inputs and external dependencies may be created and committed to facilitate easier LyX compilation.
+To avoid potential mishaps with file duplication, inputs in `/input/` and external dependencies in `/external/` should preferably exist as uncommitted symbolic links to the original source. For example, we use the code library [`gslab_make`](https://github.com/gslab-econ/gslab_make/tree/27989bff1aee3a5809faa5f65ca717b86994e0b2) to automatically create symbolic links using the information contained in `input.txt` and `external.txt`. One exception is for `paper_slides`, where copies of the inputs and external dependencies may be created and committed to facilitate easier LyX compilation.
 
 ## Build Scripts
 
 A build script is a script at the top level of a module that does the following things in sequence: (i) deletes the contents of `/output/`; (ii) checks and records the state of all inputs and external dependencies; (iii) executes the code and other steps needed to produce the output. Deleting the contents of `/output/` in step (i) is essential; it guarantees that any output following [Rule #2](https://github.com/gentzkow/template/wiki/Repository-Structure#Golden-Rules) is reproducible. 
 
-In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gentzkow/template/tree/master/lib/gslab_make) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gentzkow/template/blob/master/lib/gslab_make/README.md).
+In our repository template, build scripts are written in Python and always named `make.py`. We use the code library [`gslab_make`](https://github.com/gslab-econ/gslab_make/tree/27989bff1aee3a5809faa5f65ca717b86994e0b2) to automate steps (i) through (iii). For more information on `gslab_make`, refer to its [documentation](https://github.com/gslab-econ/gslab_make/wiki).
 
-For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed. We discuss the use of SCons in the appendix [here](SCons).
+For some large projects, we use a more sophisticated suite of build tools called [SCons](https://scons.org/). In this case, we declare the relationship between inputs and outputs more explicitly, and this allows the builder to reproduce only the portions of `/output/` that need to be updated given what has been changed.
 
 ## Standard Repository Structure
 
@@ -106,13 +106,13 @@ latex: latex
 The wiki for a repository can contain administrative documentation such as:
 
 * Longer-term ideas and todos
-* [Notes from team meetings, seminar presentations, and etc.](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature#Notes)
-* [Correspondence with outside parties](https://github.com/gentzkow/template/wiki/Notes-and-Related-Literature#Notes)
+* Notes from team meetings, seminar presentations, and etc.
+* Correspondence with outside parties
 * Status updates and replies for journal submissions
 * Press coverage
 * Account details for any relevant web services
 
-Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, the `/raw/` directory should have its own [`README.txt`](https://github.com/gentzkow/template/wiki/Repository-Structure#Standard-Modules) containing the provenance of all source files.
+Every repository should contain a README at the root level. This README should contain information about the software requirements necessary to reproduce all outputs as well as detailed setup instructions for initializing the repository. Furthermore, as discussed above, the `/raw/` directory should have its own `README.md` containing the provenance of all source files.
 
 ## LFS and .gitattributes
 [Git LFS](https://git-lfs.github.com/) is a separate piece of software that allows Git to handle large files. We require everyone running one of our repositories to have Git LFS installed because inadvertently committing large files directly can cause performance issues with the repository as it becomes overly large. This is particularly an issue with binary files as Git is incapable of diff-ing them.
