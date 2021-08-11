@@ -3,7 +3,7 @@ External dependencies refer to any file outside the repository that the code use
 ## External code libraries
 Frequently, producing output requires using code libraries that do not come with the standard installation of a software. External code libraries should be properly documented to guarantee replicability. 
 
-For code libraries supported by official software repositories (e.g., [PyPi](https://pypi.org/) for Python, [CRAN](https://cran.r-project.org/) for R, and [SSC](https://www.stata.com/support/ssc-installation/) for Stata), add the name of code library to the appropriate script in `/setup/` (i.e., `requirements.txt` for Python, `setup_r.R` for R, and `setup_stata.do` for Stata).
+Python and R libraries supported by [conda](https://anaconda.org/anaconda/repo) or [PyPI](https://pypi.org/) (`pip`) can be included to the project conda environment by adding them to `setup/conda_env.yaml`. Stata libraries supported by [SSC](https://www.stata.com/support/ssc-installation/) can be installed by adding the library names to `setup/download_stata_ado.do` and running the do file.
 
 For code libraries unsupported by official software repositories, save the code library to `/lib/`. Code libraries saved in `/lib/` should contain a `README.txt` containing provenance information.
 
@@ -22,15 +22,15 @@ Then, in the module you wish to use the external data, include in the `external.
 
 ![example-2](https://user-images.githubusercontent.com/40323298/60401152-34eb0b80-9b32-11e9-8825-fa20d1586a70.PNG)
 
-Our source is `{dropbox}`. The curly brackets here tell the `make.py` script to substitute `{dropbox}` for the value under the key `dropbox` in `config_user.yaml` (in this case `path_to_dropbox`). Had our source been `{dropbox}\folder\`, then the `make.py` script would use `path_to_dropbox\folder` as the source.
+Our source is `{dropbox}`. The curly brackets here tell the `make.py` script to substitute `{dropbox}` for the value under the key `dropbox` in `config_user.yaml` (in this case `path_to_dropbox`). Had our source been `{dropbox}/folder/`, then the `make.py` script would use `path_to_dropbox/folder` as the source.
 
-Our destination is `dropbox`. This creates a symbolic link in `external` called `dropbox` that references to the source (i.e., `C:\Users\Zong\Dropbox\`) 
+Our destination is `dropbox`. This creates a symbolic link in `external` called `dropbox` that references the source (in this case `path_to_dropbox`, though more concretely something like `/Users/<username>/Dropbox/`) 
 
 Now run your `make.py` script, which will generate the appropriate symbolic link.
 
 ![example-3](https://user-images.githubusercontent.com/40323298/60401151-34eb0b80-9b32-11e9-91ff-a716c869d600.PNG)
 
-Now, when you want to refer to the external file, use `external/dropbox/file`.
+Now, when you want to reference `/Users/<username>/Dropbox/path/to/file`, use `external/dropbox/path/to/file`.
 
 ## External Outputs
 
