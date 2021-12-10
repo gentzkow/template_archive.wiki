@@ -6,15 +6,18 @@ To-dos
 * [ ] Iterate on and improve `get_modified_sources` and `check_module_size`
 * [ ] Create Python tool to map out module dependencies on other modules
 * [ ] Replace `input.txt` and `external.txt` structure with a `paths.txt` file that defines paths using {root} and {external} locations drawn from config_user.yaml. Move other path definitions from `make.py` to `paths.txt`.
+* [ ] Reorg to have /data/raw/ and /data/clean/
+
 
 See also "[MG Template Notes](https://www.evernote.com/l/AAShbTUuKCdBFJU7XCeoeUyJzQw81Pb5mIU)" in Evernote.
 
 See also Hunt's RA manual [here](https://github.com/huntallcott/lab/wiki/Overview)
 
-## To add to RA manual
+## To add to Documentation
 - Rules for raw data directories including `readme.txt`
 - Each directory should be able to run on clean checkout of repo; so anything called by `inputs.txt` must be checked in
 - `config_user.yaml` should never be committed
 - Do not commit commented out code in major commits
 - `config.yaml` should be a one stop shop for all repository-wide metadata. Metadata that pertains only to a single module can be stored in `config_module.yaml` at the top level of the module.
+- Code should only be in /lib/ if it's used in multiple places
 
