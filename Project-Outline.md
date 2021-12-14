@@ -8,6 +8,7 @@ To-dos
 * [ ] Replace `input.txt` and `external.txt` structure with a `paths.txt` file that defines paths using {root} and {external} locations drawn from config_user.yaml. Move other path definitions from `make.py` to `paths.txt`.
 * [ ] Reorg to have /data/raw/ and /data/clean/
 * [ ] Indicate in `README.md` that Stata dependencies should be in  `/lib/stata` per the discussion and delete the reference to  `download_stata_ado.do` as well as the `download_stata_ado.do` file itself.
+* [ ] Test portability across OSes of using Docker to build template container. See [this issue](https://github.com/gentzkow/template/issues/49) and its description for details. 
 
 
 See also "[MG Template Notes](https://www.evernote.com/l/AAShbTUuKCdBFJU7XCeoeUyJzQw81Pb5mIU)" in Evernote.
