@@ -1,9 +1,10 @@
-Our template repository assumes that you have command line usage set up for the core tools used in our projects. This allows us to use the [GSLab Make library](https://github.com/gslab-econ/gslab_make) to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
+Our `template` repository assumes that you have command line usage set up for the core tools used in our projects. This allows us to use the [GSLab Make library](https://github.com/gslab-econ/gslab_make) to run multiple applications in a single [build script](https://github.com/gentzkow/template/wiki/Repository-Structure#Build-Scripts). 
 
-To set up an application for command line usage, its executable must be added to the system environment variable **PATH** so that your operating system can locate it. We provide instructions on how to add an executable to **PATH** for [Mac](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Mac) and [Windows](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Windows).
+To set up an application for command line usage, its executable must be added to the system environment variable **PATH** so that your operating system can locate it. We provide instructions on how to add an executable to **PATH** for [Mac](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Mac) and [Windows](https://github.com/gentzkow/template/wiki/Command-Line-Usage#Windows) below.
 
 ## Mac
-By default, our template repository assumes the following executable names for the following applications:
+By default, our `template` repository assumes the following executable names for the following applications:
+
    ```
    application : executable
    Python      : python
@@ -13,9 +14,11 @@ By default, our template repository assumes the following executable names for t
    Stata       : stata-mp (will need to be updated if using a version of Stata that is not Stata-MP)
    ```
 
-While these are the standard executable names for Mac, it is possible that they may differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
+While these are the standard executable names for Mac, it is possible that they may differ on your computer. Default executable names can be updated in `config_user.yaml`. For further details, see the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
 
-To check if an application is setup for command line usage, type `which executable` into a terminal. If no path appears, then the application is not setup for command line usage. To add the executable of an application to **PATH**:
+Notice that the **`LyX`** installation and command line usage feature will only operate with the addition of a valid `TeX` distribution (i.e., [MacTeX](https://www.tug.org/mactex/) for MacOS).
+
+To check if an application is setup for command line usage, type `which <executable>` into a terminal. If no path appears, then the application is not setup for command line usage. To add the executable of an application to **PATH**:
 
 1. Locate the executable for an application. For example, the executable for Stata is typically found at `/Applications/Stata/StataMP.app/Contents/MacOS/statamp`. (To open an `.app`, right click and click `Show package contents`.)
 2. In a terminal, from your user directory (`/Users/name`) run the following bash commands:
@@ -31,11 +34,11 @@ To check if an application is setup for command line usage, type `which executab
 
    For example, if your Stata executable was located in `/Applications/Stata/StataMP.app/Contents/MacOS/statamp`, you would want to type in the following text into the Nano editor: `export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"`.
 
-4. Save and exit the Nano editor by pressing CTRL + X, Y, and enter.
+4. Save and exit the Nano editor by pressing CTRL + X, then Y, then enter.
 
 #### Sample .bash_profile
 
-Below is a sample `.bash_profile` including the typical paths to Stata, R, LyX, and Python. It is possible that the paths on your computer may differ.
+Below is a sample `.bash_profile` including the typical paths to `STATA`, `R`, `LyX`, and `Python`. The paths on your computer may differ.
  
 ```
 export PATH="$PATH:/Applications/Stata/StataMP.app/Contents/MacOS"
@@ -56,7 +59,7 @@ R           : Rscript
 Stata       : statamp
 ```
 
-However, these are the default executable names for Mac and therefore likely to differ on your computer. Default executable names can be updated in `config_user.yaml`. For further detail, see discussion on the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
+However, these are the default executable names for Mac and therefore likely to differ on your computer. Default executable names can be updated in `config_user.yaml`. For further details, see the [configuration files](https://github.com/gentzkow/template/wiki/Repository-Structure#Configuration-Files) page.
 
 Executable names for Windows will typically look like the following:
 
@@ -69,7 +72,9 @@ R           : Rscript
 Stata       : stata_executable
 ```
 
-`stata_executable` refers to name of your Stata executable. For example, if your Stata executable was located in `C:\Program Files\Stata15\StataMP-64.exe`, you would want to type in the following into your `config_user.yaml`: `stata: StataMP-64`. You would then want to add your Stata executable to **PATH**.
+Notice that the **`LyX`** installation and command line usage feature will only operate with the addition of a valid `TeX` distribution (i.e., [TexLive](https://tug.org/texlive/windows.html) for WindowsOS).
+
+The line: `stata_executable` refers to name of your `STATA` executable. For example, if your `STATA` executable was located in `C:\Program Files\Stata15\StataMP-64.exe`, you would want to type in the following into your `config_user.yaml`: `stata: StataMP-64`. You would then want to add your `STATA` executable to **PATH**.
 
 To check if an application is setup for command line usage, type `where executable` into a terminal. If no path appears, then the application is not setup for command line usage. To add the executable of an application to **PATH**:
 
