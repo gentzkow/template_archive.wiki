@@ -67,7 +67,7 @@ Executable names for Windows will typically look like the following:
 application : executable
 Python      : python
 git-lfs     : git-lfs
-LyX         : LyX#.# (where #.# refers to the version number)
+LyX         : LyX#.# (where #.# refers to the `LyX` software version number)
 R           : Rscript
 Stata       : stata_executable
 ```
