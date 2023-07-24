@@ -1,6 +1,5 @@
 To-dos
 
-* [ ] Finish refactoring `textfill`
 * [ ] Continue adding unit tests and improve exception checks for unit tests intended to fail
 * [ ] Add top level /examples/ directory containing modules illustrating lots of different use cases. Consider making the main repository modules use only Python + Latex and then use the /examples/ to illustrate Stata, R, Lyx, as well as other things like Matlab, etc. that we want to support
 * [ ] Iterate on and improve `get_modified_sources` and `check_module_size`
@@ -9,6 +8,7 @@ To-dos
 * [ ] Reorg to have /data/raw/ and /data/clean/
 * [ ] Indicate in `README.md` that Stata dependencies should be in  `/lib/stata` per the discussion and delete the reference to  `download_stata_ado.do` as well as the `download_stata_ado.do` file itself.
 * [ ] Test portability across OSes of using Docker to build template container. See [this issue](https://github.com/gentzkow/template/issues/49) and its description for details. 
+* [ ] Revisit replacing the current `config.yaml`/`config_user_yaml` logic to reduce extra steps for users that will adhere to defaults. Per [this comment](https://github.com/gslab-econ/gslab_make/pull/42#issuecomment-1638696617), that would imply finding a solutions that can implement default values both for external directories (i.e., the default external directory is the Dropbox directory within the user's system) and executable names.
 
 
 See also "[MG Template Notes](https://www.evernote.com/l/AAShbTUuKCdBFJU7XCeoeUyJzQw81Pb5mIU)" in Evernote.
